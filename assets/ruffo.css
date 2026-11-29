@@ -195,3 +195,19 @@ header-actions { display: flex !important; align-items: center; gap: 14px; }
   font-family: var(--font-heading--family); box-shadow: 3px 3px 0 var(--ruffo-ink);
 }
 .product-card__image, .product-card .card-gallery { border-radius: 16px; overflow: hidden; }
+
+/* Add to cart always visible, expanded, on every card */
+button.quick-add__button, button.quick-add__button:disabled {
+  display: flex !important;
+  opacity: 1 !important;
+  width: max-content !important;
+  height: auto !important;
+  padding: 8px 16px 8px 8px;
+  gap: 4px;
+  font-size: 16px;
+  backdrop-filter: none;
+  background: var(--ruffo-red) !important;
+  color: #fff !important;
+}
+button.quick-add__button:disabled { background: #fff !important; color: var(--ruffo-ink) !important; }
+button.quick-add__button:hover { scale: 1.04; }

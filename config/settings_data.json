@@ -93,7 +93,9 @@
     "badge_sale_text_color": "#231F20",
     "page_background_color": "#FFF7E3",
     "page_text_color": "#231F20",
-    "logo": "shopify://shop_images/petfriendly-icon.png"
+    "logo": "shopify://shop_images/petfriendly-icon.png",
+    "quick_add": true,
+    "mobile_quick_add": true
   },
   "presets": {
     "Default": {
