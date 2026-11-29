@@ -211,3 +211,12 @@ button.quick-add__button, button.quick-add__button:disabled {
 }
 button.quick-add__button:disabled { background: #fff !important; color: var(--ruffo-ink) !important; }
 button.quick-add__button:hover { scale: 1.04; }
+
+/* Consistent containers: 1240px max, 32px side padding (16px on mobile), same as the design */
+.page-width-wide, .page-width-normal, .page-width-narrow, .page-width-content { --page-margin: 16px; }
+@media screen and (min-width: 750px) {
+  .page-width-wide, .page-width-normal, .page-width-narrow, .page-width-content { --page-margin: 32px; }
+}
+.ruffo-wrap { max-width: 1240px; margin-inline: auto; padding-inline: 32px; box-sizing: border-box; }
+@media (max-width: 749px) { .ruffo-wrap { padding-inline: 16px; } }
+.ruffo-section, .ruffo-hero, .ruffo-collection-banner { box-sizing: border-box; }
