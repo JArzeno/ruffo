@@ -20,8 +20,8 @@
             "text": "Free shipping on orders over [$XX] \u00b7 Easy returns \u00b7 Treats for every tail",
             "link": "",
             "font": "var(--font-subheading--family)",
-            "font_size": "0.75rem",
-            "weight": "",
+            "font_size": "0.9375rem",
+            "weight": "800",
             "letter_spacing": "normal",
             "case": "none"
           },
@@ -38,7 +38,8 @@
         "divider_width": 0,
         "padding-block-start": 10,
         "padding-block-end": 10,
-        "divider_color": "{{ settings.color_palette.color3 }}"
+        "divider_color": "{{ settings.color_palette.color3 }}",
+        "background_color": "#231F20"
       }
     },
     "header_section": {
@@ -94,11 +95,14 @@
         "enable_sticky_header": "always",
         "divider_width": 0,
         "divider_size": "page-width",
-        "border_width": 0,
+        "border_width": 3,
         "enable_transparent_header_home": false,
         "enable_transparent_header_product": false,
         "enable_transparent_header_collection": false,
-        "actions_display_style": "icon"
+        "actions_display_style": "icon",
+        "background_color_top": "#FFF7E3",
+        "text_color_top": "#231F20",
+        "bottom_border_color": "#231F20"
       }
     }
   },

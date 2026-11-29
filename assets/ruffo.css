@@ -175,3 +175,8 @@ cart-icon.header-actions__cart-icon .cart-bubble { position: static; background:
 }
 .header-actions__action:has(cart-icon):hover { background: none; }
 cart-icon.header-actions__cart-icon { white-space: nowrap; }
+
+/* Header round 3 */
+header-actions { display: flex !important; align-items: center; gap: 14px; }
+.announcement-bar, .announcement-bar * { color: var(--ruffo-yellow) !important; font-weight: 800; }
+.header-logo .ruffo-logo-word, .header-logo__image + .ruffo-logo-word { display: inline-block !important; }
