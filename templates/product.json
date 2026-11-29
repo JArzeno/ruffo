@@ -148,25 +148,21 @@
                     "padding-inline-end": 0
                   },
                   "blocks": {}
+                },
+                "review_stars": {
+                  "type": "review",
+                  "settings": {
+                    "stars_style": "shaded",
+                    "show_number": true
+                  },
+                  "blocks": {}
                 }
               },
               "block_order": [
                 "text_xpVMaM",
+                "review_stars",
                 "price_tVjtKg"
               ]
-            },
-            "divider_VJhene": {
-              "type": "_divider",
-              "name": "t:names.divider",
-              "settings": {
-                "thickness": 1,
-                "corner_radius": "square",
-                "divider_color": "{{ settings.color_palette.color3 }}",
-                "width_percent": 100,
-                "padding-block-start": 0,
-                "padding-block-end": 0
-              },
-              "blocks": {}
             },
             "variant_picker_R3rGDr": {
               "type": "variant-picker",
@@ -240,37 +236,147 @@
                 "padding-inline-end": 0
               },
               "blocks": {}
+            },
+            "accordion_ruffo": {
+              "type": "accordion",
+              "settings": {
+                "icon": "plus",
+                "dividers": true
+              },
+              "blocks": {
+                "row_feeding": {
+                  "type": "_accordion-row",
+                  "settings": {
+                    "heading": "Feeding guide",
+                    "open_by_default": true,
+                    "icon": "none"
+                  },
+                  "blocks": {
+                    "row_feeding_t": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Feed as a treat, up to [10]% of daily calories. Check with your vet before a new diet.</p>"
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "row_feeding_t"
+                  ]
+                },
+                "row_ingredients": {
+                  "type": "_accordion-row",
+                  "settings": {
+                    "heading": "Ingredients and nutrition",
+                    "open_by_default": false,
+                    "icon": "none"
+                  },
+                  "blocks": {
+                    "row_ingredients_t": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Ingredients and nutrition details go here.</p>"
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "row_ingredients_t"
+                  ]
+                },
+                "row_shipping": {
+                  "type": "_accordion-row",
+                  "settings": {
+                    "heading": "Shipping and returns",
+                    "open_by_default": false,
+                    "icon": "none"
+                  },
+                  "blocks": {
+                    "row_shipping_t": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Orders ship from [LOCATION]. See our full return policy for details.</p>"
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "row_shipping_t"
+                  ]
+                }
+              },
+              "block_order": [
+                "row_feeding",
+                "row_ingredients",
+                "row_shipping"
+              ]
             }
           },
           "block_order": [
             "group_icgrde",
-            "divider_VJhene",
             "variant_picker_R3rGDr",
             "buy_buttons_eYQEYi",
-            "text_aEtTtq"
+            "text_aEtTtq",
+            "accordion_ruffo"
           ]
-        },
-        "disclosures": {
-          "type": "disclosures",
-          "settings": {
-            "padding-block-start": 0,
-            "padding-block-end": 0
-          },
-          "blocks": {}
         }
       },
-      "block_order": [
-        "disclosures"
-      ],
+      "block_order": [],
       "settings": {
         "content_width": "content-center-aligned",
         "desktop_media_position": "left",
         "equal_columns": false,
         "limit_details_width": false,
-        "gap": 48,
+        "gap": 56,
         "padding-block-start": 0,
         "padding-block-end": 0
       }
+    },
+    "ruffo_features": {
+      "type": "ruffo-features",
+      "blocks": {
+        "f0": {
+          "type": "feature",
+          "settings": {
+            "title": "Real chicken first",
+            "text": "Chicken is the first ingredient, with no fillers or artificial colors."
+          }
+        },
+        "f1": {
+          "type": "feature",
+          "settings": {
+            "title": "Crunchy and light",
+            "text": "Baked, not fried. Small bites that are easy to break for small dogs."
+          }
+        },
+        "f2": {
+          "type": "feature",
+          "settings": {
+            "title": "Gentle on tummies",
+            "text": "One protein and simple ingredients make it easy to introduce."
+          }
+        },
+        "f3": {
+          "type": "feature",
+          "settings": {
+            "title": "Stays fresh",
+            "text": "Resealable bag keeps bites crisp between treat time."
+          }
+        }
+      },
+      "block_order": [
+        "f0",
+        "f1",
+        "f2",
+        "f3"
+      ],
+      "settings": {}
+    },
+    "ruffo_reviews": {
+      "type": "ruffo-reviews",
+      "blocks": {},
+      "block_order": [],
+      "settings": {}
     },
     "product_recommendations_qggXJq": {
       "type": "product-recommendations",
@@ -410,6 +516,8 @@
   },
   "order": [
     "main",
+    "ruffo_features",
+    "ruffo_reviews",
     "product_recommendations_qggXJq"
   ]
 }

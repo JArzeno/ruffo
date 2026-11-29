@@ -1,0 +1,37 @@
+<section class="ruffo-wrap" style="padding-top:32px" {{ section.shopify_attributes }}>
+  <nav class="ruffo-crumbs" aria-label="Breadcrumb">
+    <a href="{{ routes.root_url }}">Home</a> / <span>{{ collection.title }}</span>
+  </nav>
+  <div class="ruffo-collection-banner ruffo-panel" style="border-radius:32px;box-shadow:6px 6px 0 var(--ruffo-ink)">
+    <div>
+      <h1 class="ruffo-display ruffo-collection-banner__title">{{ collection.title }}</h1>
+      {% assign desc = collection.description | strip_html | truncate: 220 %}
+      <p class="ruffo-collection-banner__text">{{ desc | default: section.settings.fallback_text }}</p>
+    </div>
+    {% if section.settings.button_label != blank %}
+      <a class="button button-secondary" href="{{ section.settings.button_link | default: '#' }}">{{ section.settings.button_label }}</a>
+    {% endif %}
+  </div>
+  {% assign menu = section.settings.subcategories %}
+  {% if menu != blank and linklists[menu].links.size > 0 %}
+    <nav class="ruffo-chips" aria-label="Subcategories">
+      <a class="ruffo-chip ruffo-chip--on" href="{{ collection.url }}">All {{ collection.title | downcase }}</a>
+      {% for link in linklists[menu].links %}
+        <a class="ruffo-chip" href="{{ link.url }}">{{ link.title }}</a>
+      {% endfor %}
+    </nav>
+  {% endif %}
+</section>
+
+{% schema %}
+{
+  "name": "Ruffo collection banner",
+  "settings": [
+    { "type": "textarea", "id": "fallback_text", "label": "Text when the collection has no description", "default": "Meals that fit your dog's size, age and taste. Not sure what to pick? Filter by life stage and breed size, or ask us." },
+    { "type": "text", "id": "button_label", "label": "Button label", "default": "Not sure? Take the quiz" },
+    { "type": "url", "id": "button_link", "label": "Button link" },
+    { "type": "link_list", "id": "subcategories", "label": "Subcategory menu" }
+  ],
+  "presets": [ { "name": "Ruffo collection banner" } ]
+}
+{% endschema %}

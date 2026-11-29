@@ -1,0 +1,23 @@
+<section id="reviews" class="ruffo-section ruffo-wrap" style="margin-top:96px" {{ section.shopify_attributes }}>
+  <div class="ruffo-reviews">
+    <div class="ruffo-card ruffo-reviews__summary">
+      <h2 class="ruffo-display" style="font-size:52px;margin:0 0 10px">{{ section.settings.heading }}</h2>
+      {% if product.metafields.reviews.rating.value %}
+        <p style="margin:0 0 6px;font-size:56px;font-weight:900;line-height:1">{{ product.metafields.reviews.rating.value.rating }}</p>
+        <p style="margin:0;font-weight:800">based on {{ product.metafields.reviews.rating_count }} reviews</p>
+      {% endif %}
+    </div>
+    <div>
+      {% content_for 'blocks' %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Ruffo reviews",
+  "settings": [ { "type": "text", "id": "heading", "label": "Heading", "default": "Reviews" } ],
+  "blocks": [ { "type": "@app" } ],
+  "presets": [ { "name": "Ruffo reviews" } ]
+}
+{% endschema %}

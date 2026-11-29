@@ -1,0 +1,30 @@
+<section class="ruffo-section ruffo-wrap" style="margin-top:96px" {{ section.shopify_attributes }}>
+  <h2 class="ruffo-display ruffo-section__title" style="margin-bottom:32px">{{ section.settings.heading }}</h2>
+  <div class="ruffo-features">
+    {% for block in section.blocks %}
+      <div class="ruffo-card ruffo-feature" {{ block.shopify_attributes }}>
+        <div class="ruffo-cat__media" style="height:150px;margin-bottom:18px">
+          {% if block.settings.image != blank %}{{ block.settings.image | image_url: width: 400 | image_tag: loading: 'lazy', alt: block.settings.title }}{% endif %}
+        </div>
+        <h3 style="margin:0 0 8px;font-size:22px;font-weight:900">{{ block.settings.title }}</h3>
+        <p style="margin:0;font-weight:600;line-height:1.5">{{ block.settings.text }}</p>
+      </div>
+    {% endfor %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Ruffo features",
+  "settings": [ { "type": "text", "id": "heading", "label": "Heading", "default": "Why dogs love it" } ],
+  "blocks": [
+    { "type": "feature", "name": "Feature", "settings": [
+      { "type": "image_picker", "id": "image", "label": "Image" },
+      { "type": "text", "id": "title", "label": "Title", "default": "Real chicken first" },
+      { "type": "textarea", "id": "text", "label": "Text", "default": "Chicken is the first ingredient, with no fillers or artificial colors." }
+    ] }
+  ],
+  "max_blocks": 4,
+  "presets": [ { "name": "Ruffo features", "blocks": [ { "type": "feature" }, { "type": "feature" }, { "type": "feature" }, { "type": "feature" } ] } ]
+}
+{% endschema %}
