@@ -1,0 +1,46 @@
+<section class="ruffo-section ruffo-wrap" style="margin-top:96px" {{ section.shopify_attributes }}>
+  <div class="ruffo-about">
+    <div class="ruffo-about__media">
+      {% if section.settings.image != blank %}
+        {{ section.settings.image | image_url: width: 1000 | image_tag: loading: 'lazy', alt: section.settings.image.alt }}
+      {% endif %}
+    </div>
+    <div>
+      <p class="ruffo-eyebrow">{{ section.settings.eyebrow }}</p>
+      <h2 class="ruffo-display ruffo-about__title">{{ section.settings.heading }}</h2>
+      <p class="ruffo-about__text">{{ section.settings.text }}</p>
+      <ul class="ruffo-about__list">
+        {% for block in section.blocks %}
+          <li {{ block.shopify_attributes }}>
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>
+            {{ block.settings.text }}
+          </li>
+        {% endfor %}
+      </ul>
+      {% if section.settings.button_label != blank %}
+        <a class="button button-secondary" href="{{ section.settings.button_link | default: '#' }}">{{ section.settings.button_label }}</a>
+      {% endif %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Ruffo about",
+  "settings": [
+    { "type": "image_picker", "id": "image", "label": "Photo" },
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "About us" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Made by dog people, for dog people" },
+    { "type": "textarea", "id": "text", "label": "Text", "default": "Ruffo started in a park with one very opinionated schnauzer. We test every product on real walks, real meals and real couch naps before it reaches your cart." },
+    { "type": "text", "id": "button_label", "label": "Button label", "default": "Read our story" },
+    { "type": "url", "id": "button_link", "label": "Button link" }
+  ],
+  "blocks": [
+    { "type": "point", "name": "Point", "settings": [ { "type": "text", "id": "text", "label": "Text", "default": "Ingredients checked by a vet" } ] }
+  ],
+  "max_blocks": 5,
+  "presets": [
+    { "name": "Ruffo about", "blocks": [ { "type": "point", "settings": { "text": "Ingredients checked by a vet" } }, { "type": "point", "settings": { "text": "Sizing guides for every breed and age" } }, { "type": "point", "settings": { "text": "Real people answer your messages" } } ] }
+  ]
+}
+{% endschema %}
