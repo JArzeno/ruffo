@@ -161,3 +161,17 @@ cart-icon.header-actions__cart-icon {
 }
 cart-icon.header-actions__cart-icon .cart-bubble { position: static; background: #fff; color: var(--ruffo-ink); }
 @media (max-width: 749px) { .ruffo-logo-word { font-size: 32px; } .ruffo-logo-mark { width: 44px; height: 44px; } }
+
+/* Header fixes: cream rows, cart wrapper not a 44px circle, spacing between actions */
+.header, .header__row, .header__columns, header-component, #header-component {
+  --color-background-top-row: #fff7e3;
+  --color-background-bottom-row: #fff7e3;
+  background-color: #fff7e3;
+}
+.header__row { background-color: #fff7e3 !important; }
+.header-actions { display: flex; align-items: center; gap: 14px; }
+.header-actions__action:has(cart-icon) {
+  width: auto; height: auto; min-width: 0; border: 0; border-radius: 0; background: none; padding: 0; overflow: visible;
+}
+.header-actions__action:has(cart-icon):hover { background: none; }
+cart-icon.header-actions__cart-icon { white-space: nowrap; }
