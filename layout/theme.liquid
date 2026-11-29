@@ -19,10 +19,26 @@
 
     {%- render 'meta-tags' -%}
     {%- render 'stylesheets' -%}
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chewy&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
     {%- render 'card-hover-effect-styles' -%}
     {%- render 'scripts' -%}
     {%- render 'theme-styles-variables' -%}
     {%- render 'color-palette' -%}
+    <style>
+      :root {
+        --color-background: #fff7e3;
+        --color-foreground: #231f20;
+        --color-border: #231f20;
+        --font-body--family: Nunito, system-ui, sans-serif;
+        --font-subheading--family: Nunito, system-ui, sans-serif;
+        --font-heading--family: Chewy, cursive;
+        --font-accent--family: Chewy, cursive;
+      }
+      body, .color-scheme-1, [class*='color-scheme'] { background-color: #fff7e3; color: #231f20; }
+    </style>
+
 
     {% if request.design_mode %}
       {%- render 'theme-editor' -%}

@@ -90,7 +90,9 @@
     "palette_secondary_button_text": "#231F20",
     "palette_secondary_button_border": "#231F20",
     "badge_sale_background_color": "#FFD84B",
-    "badge_sale_text_color": "#231F20"
+    "badge_sale_text_color": "#231F20",
+    "page_background_color": "#FFF7E3",
+    "page_text_color": "#231F20"
   },
   "presets": {
     "Default": {
