@@ -239,3 +239,17 @@ button.quick-add__button:hover { scale: 1.04; }
   .header__column { gap: 8px; }
   .header-actions__action:not(:has(cart-icon)) { margin-inline: 0; }
 }
+
+/* Footer */
+.ruffo-footer { background: var(--ruffo-ink); color: var(--ruffo-cream); margin-top: 96px; padding: 64px 0 32px; }
+.ruffo-footer a { color: var(--ruffo-cream); text-decoration: none; font-weight: 700; }
+.ruffo-footer a:hover { color: var(--ruffo-yellow); text-decoration: underline; }
+.ruffo-footer__grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 40px; }
+.ruffo-footer__brand { font-size: 52px; color: var(--ruffo-yellow); }
+.ruffo-footer__tagline { margin: 12px 0 0; font-size: 16px; line-height: 1.6; max-width: 300px; font-weight: 600; }
+.ruffo-footer__heading { margin: 0 0 14px; font-family: var(--font-body--family); font-size: 14px; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; color: var(--ruffo-yellow); }
+.ruffo-footer__list { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+.ruffo-footer__bottom { margin-top: 48px; padding-top: 24px; border-top: 2px solid #4f4f4f; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px; font-size: 14px; font-weight: 700; }
+.ruffo-footer__policies { display: flex; gap: 20px; flex-wrap: wrap; }
+@media (max-width: 989px) { .ruffo-footer__grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 599px) { .ruffo-footer { margin-top: 56px; padding-top: 40px; } .ruffo-footer__grid { grid-template-columns: 1fr; } }
