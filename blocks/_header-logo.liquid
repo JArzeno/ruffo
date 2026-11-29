@@ -63,7 +63,6 @@
         width="60"
         height="60"
       >
-      <span class="ruffo-logo-word">{{ shop.name }}</span>
     {% else %}
     {% render 'image',
       image: settings.logo,
@@ -74,6 +73,7 @@
       style: logo_style
     %}
     {% endif %}
+    <span class="ruffo-logo-word">{{ shop.name }}</span>
   </span>
 
   {% if use_inverse_logo %}
