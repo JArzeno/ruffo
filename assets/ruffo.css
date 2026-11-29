@@ -220,3 +220,22 @@ button.quick-add__button:hover { scale: 1.04; }
 .ruffo-wrap { max-width: 1240px; margin-inline: auto; padding-inline: 32px; box-sizing: border-box; }
 @media (max-width: 749px) { .ruffo-wrap { padding-inline: 16px; } }
 .ruffo-section, .ruffo-hero, .ruffo-collection-banner { box-sizing: border-box; }
+
+/* Mobile header */
+.header-logo { gap: 10px; }
+.header-logo .ruffo-logo-word { display: inline-block; white-space: nowrap; }
+.header-actions__action { flex: none; aspect-ratio: 1 / 1; }
+.header-actions__action:has(cart-icon) { aspect-ratio: auto; }
+@media (max-width: 749px) {
+  .header-actions__action { width: 40px; height: 40px; min-width: 40px; }
+  .header-actions__action:has(cart-icon) { width: auto; height: auto; min-width: 0; }
+  cart-icon.header-actions__cart-icon {
+    width: 44px; height: 44px; padding: 0; justify-content: center; border-radius: 50%; gap: 0;
+  }
+  cart-icon.header-actions__cart-icon .svg-wrapper { width: 22px; height: 22px; display: flex; color: #fff; }
+  cart-icon.header-actions__cart-icon .svg-wrapper svg { width: 22px; height: 22px; }
+  .header-logo .ruffo-logo-word { font-size: 30px; }
+  .ruffo-logo-mark, .header-logo__image { width: 40px; height: 40px; }
+  .header__column { gap: 8px; }
+  .header-actions__action:not(:has(cart-icon)) { margin-inline: 0; }
+}
