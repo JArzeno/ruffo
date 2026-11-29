@@ -180,3 +180,7 @@ cart-icon.header-actions__cart-icon { white-space: nowrap; }
 header-actions { display: flex !important; align-items: center; gap: 14px; }
 .announcement-bar, .announcement-bar * { color: var(--ruffo-yellow) !important; font-weight: 800; }
 .header-logo .ruffo-logo-word, .header-logo__image + .ruffo-logo-word { display: inline-block !important; }
+
+/* Header round 4: space between search and account */
+.header__column { gap: 14px; }
+.header-actions__action:not(:has(cart-icon)) { margin-inline: 4px; }
