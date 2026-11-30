@@ -10,6 +10,8 @@
 {
   "current": {
     "logo": "shopify://shop_images/petfriendly-icon.png",
-    "content_for_index": []
+    "content_for_index": [],
+    "cart_type": "drawer",
+    "auto_open_cart_drawer": true
   }
 }

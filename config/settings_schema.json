@@ -17,8 +17,7 @@
       {
         "type": "image_picker",
         "id": "logo",
-        "label": "t:settings.default_logo",
-        "default": "shopify://shop_images/petfriendly-icon.png"
+        "label": "t:settings.default_logo"
       },
       {
         "type": "image_picker",
@@ -98,25 +97,25 @@
       {
         "type": "font_picker",
         "id": "type_body_font",
-        "default": "nunito_n6",
+        "default": "work_sans_n4",
         "label": "t:options.body"
       },
       {
         "type": "font_picker",
         "id": "type_subheading_font",
-        "default": "nunito_n8",
+        "default": "work_sans_n5",
         "label": "t:options.subheading"
       },
       {
         "type": "font_picker",
         "id": "type_heading_font",
-        "default": "chewy_n4",
+        "default": "anonymous_pro_n4",
         "label": "t:options.heading"
       },
       {
         "type": "font_picker",
         "id": "type_accent_font",
-        "default": "chewy_n4",
+        "default": "anonymous_pro_n4",
         "label": "t:options.accent"
       },
       {
@@ -1527,7 +1526,7 @@
         "type": "checkbox",
         "id": "auto_open_cart_drawer",
         "label": "t:settings.auto_open_cart_drawer",
-        "default": false,
+        "default": true,
         "visible_if": "{{ settings.cart_type == 'drawer' }}"
       },
       {
