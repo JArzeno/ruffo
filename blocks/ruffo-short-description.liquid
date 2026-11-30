@@ -1,0 +1,17 @@
+{%- assign short_description = closest.product.metafields.custom.short_description -%}
+{%- if short_description != blank -%}
+  <div class="product-short-description" {{ block.shopify_attributes }}>
+    {{ short_description | metafield_tag }}
+  </div>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Short description",
+  "tag": null,
+  "settings": [
+    { "type": "paragraph", "content": "Shows the product's custom.short_description metafield. Hidden when the metafield is empty." }
+  ],
+  "presets": [ { "name": "Short description" } ]
+}
+{% endschema %}

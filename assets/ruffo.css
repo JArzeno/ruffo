@@ -593,3 +593,9 @@ cart-icon.header-actions__cart-icon.header-actions__cart-icon--has-cart svg { ma
   .cart-page__items .cart-items__table-row { padding: 12px !important; border-radius: 20px; }
   .cart-page__summary { padding: 18px !important; }
 }
+
+/* Short description under the price */
+.product-short-description { font-size: 18px; line-height: 1.6; font-weight: 600; color: var(--ruffo-ink); }
+.product-short-description p { margin: 0; }
+.product-details .accordion .rte, .product-details .accordion .text-block { font-weight: 600; line-height: 1.6; }
+@media (max-width: 749px) { .product-short-description { font-size: 16px; } }
