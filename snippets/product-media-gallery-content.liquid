@@ -79,7 +79,7 @@
   else
     assign slideshow_class = ''
 
-    if media_presentation == 'carousel'
+    if media_presentation == 'carousel' and block_settings.slideshow_controls_style != 'thumbnails'
       assign render_slideshow_arrows = true
     endif
   endif
@@ -471,7 +471,10 @@
             controls_on_media: controls_on_media,
             pagination_position: pagination_position,
             aspect_ratio: block_settings.aspect_ratio,
-            thumbnail_radius: block_settings.thumbnail_radius
+            thumbnail_radius: block_settings.thumbnail_radius,
+            show_arrows: true,
+            icon_style: icons_style,
+            shape: 'circle'
           -%}
         {% endif %}
 
