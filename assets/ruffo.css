@@ -439,3 +439,18 @@ media-gallery .slideshow-controls__thumbnails .slideshow-control {
 .product-details .quantity-selector input[type='number'] {
   border: 0 !important; box-shadow: none !important; background: transparent !important; font-weight: 900; font-size: 20px; color: var(--ruffo-ink);
 }
+
+/* Product page to match the design exactly */
+media-gallery { --gallery-aspect-ratio: 10 / 9 !important; max-width: none; width: 100%; }
+media-gallery .slideshow-controls__thumbnails {
+  display: grid !important; grid-template-columns: repeat(4, 1fr); gap: 14px !important; width: 100%; margin: 0; padding: 16px 0 0 !important;
+}
+media-gallery .slideshow-controls__thumbnails .slideshow-control {
+  width: 100% !important; height: auto !important; flex: none; aspect-ratio: 4 / 3; border-radius: 16px;
+}
+@media (max-width: 749px) {
+  media-gallery .slideshow-controls__thumbnails .slideshow-control { width: 100% !important; height: auto !important; }
+}
+.ruffo-subscribe { margin-top: 14px; }
+.ruffo-subscribe__button { width: 100%; justify-content: center; font-size: 22px; padding-block: 16px; background: #fff; color: var(--ruffo-ink); }
+.product-details .accordion summary .svg-wrapper, .product-details .accordion summary svg { display: none; }

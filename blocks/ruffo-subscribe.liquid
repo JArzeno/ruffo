@@ -1,0 +1,25 @@
+{%- liquid
+  assign product_resource = closest.product
+  assign variant = product_resource.selected_or_first_available_variant
+  assign plan_group = product_resource.selling_plan_groups | first
+  assign plan = plan_group.selling_plans | first
+-%}
+{% if plan != blank and product_resource.available %}
+  <form method="post" action="{{ routes.cart_add_url }}" class="ruffo-subscribe" {{ block.shopify_attributes }}>
+    <input type="hidden" name="id" value="{{ variant.id }}">
+    <input type="hidden" name="selling_plan" value="{{ plan.id }}">
+    <input type="hidden" name="quantity" value="1">
+    <button type="submit" class="button button-secondary ruffo-subscribe__button">{{ block.settings.label }}</button>
+  </form>
+{% endif %}
+
+{% schema %}
+{
+  "name": "Ruffo subscribe",
+  "tag": null,
+  "settings": [
+    { "type": "text", "id": "label", "label": "Button label", "default": "Subscribe and save" }
+  ],
+  "presets": [ { "name": "Ruffo subscribe" } ]
+}
+{% endschema %}

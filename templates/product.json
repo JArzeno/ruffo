@@ -326,6 +326,12 @@
             "info_box": {
               "type": "ruffo-info-box",
               "settings": {}
+            },
+            "subscribe": {
+              "type": "ruffo-subscribe",
+              "settings": {
+                "label": "Subscribe and save"
+              }
             }
           },
           "block_order": [
@@ -333,6 +339,7 @@
             "text_aEtTtq",
             "variant_picker_R3rGDr",
             "buy_buttons_eYQEYi",
+            "subscribe",
             "info_box",
             "accordion_ruffo"
           ]
