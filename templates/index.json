@@ -36,7 +36,15 @@
         "t1",
         "t2"
       ],
-      "settings": {}
+      "settings": {
+        "eyebrow": "New in: snuffle toys and puzzle feeders",
+        "heading": "Happy tails start here",
+        "text": "Lick mats, slow feeders, snuffle toys and puzzles that slow meals down and keep your dog busy and relaxed at home.",
+        "button_label": "Shop best sellers",
+        "button_link": "",
+        "button_2_label": "Find the right fit",
+        "button_2_link": ""
+      }
     },
     "ruffo_categories": {
       "type": "ruffo-categories",
@@ -44,25 +52,49 @@
         "c0": {
           "type": "category",
           "settings": {
+            "collection": "lick-mats",
+            "title": "",
             "description": "Calm licking for busy minds"
           }
         },
         "c1": {
           "type": "category",
           "settings": {
-            "description": "Slow down fast eaters"
+            "collection": "puzzle-toys-feeders",
+            "title": "",
+            "description": "Brain games for busy pups"
           }
         },
         "c2": {
           "type": "category",
           "settings": {
-            "description": "Sniff, search and unwind"
+            "collection": "slow-feeders",
+            "title": "",
+            "description": "Slow down fast eaters"
           }
         },
         "c3": {
           "type": "category",
           "settings": {
-            "description": "Brain games for busy pups"
+            "collection": "snuffle-nose-work",
+            "title": "",
+            "description": "Sniff, search and unwind"
+          }
+        },
+        "c4": {
+          "type": "category",
+          "settings": {
+            "collection": "calm-enrichment-kits",
+            "title": "",
+            "description": "Everything to settle in one box"
+          }
+        },
+        "c5": {
+          "type": "category",
+          "settings": {
+            "collection": "grooming-enrichment",
+            "title": "",
+            "description": "Lick and relax through grooming time"
           }
         }
       },
@@ -70,9 +102,14 @@
         "c0",
         "c1",
         "c2",
-        "c3"
+        "c3",
+        "c4",
+        "c5"
       ],
-      "settings": {}
+      "settings": {
+        "heading": "Shop by what your dog needs",
+        "link_label": "See all categories"
+      }
     },
     "product_list_fa6P9H": {
       "type": "product-list",
@@ -97,11 +134,13 @@
             "height": "fit",
             "custom_height": 100,
             "background_media": "none",
+            "background_color": "",
             "video_position": "cover",
             "background_image_position": "cover",
             "border": "none",
             "border_width": 1,
             "border_opacity": 100,
+            "border_color": "",
             "border_radius": 0,
             "padding-block-start": 0,
             "padding-block-end": 0,
@@ -124,6 +163,7 @@
                 "letter_spacing": "normal",
                 "case": "none",
                 "wrap": "pretty",
+                "text_color": "",
                 "background": false,
                 "background_color": "#00000026",
                 "corner_radius": 0,
@@ -141,6 +181,10 @@
                 "label": "View all",
                 "open_in_new_tab": false,
                 "style_class": "button-unstyled",
+                "custom_button_background": "{{ settings.color_palette.foreground }}",
+                "custom_button_text": "{{ settings.color_palette.background }}",
+                "custom_button_border": "{{ settings.color_palette.background }}",
+                "link_text_color": "",
                 "width": "fit-content",
                 "custom_width": 100,
                 "width_mobile": "fit-content",
@@ -160,9 +204,11 @@
           "static": true,
           "settings": {
             "product_card_gap": 10,
+            "background_color": "",
             "border": "solid",
             "border_width": 3,
             "border_opacity": 100,
+            "border_color": "",
             "border_radius": 24,
             "padding-block-start": 14,
             "padding-block-end": 16,
@@ -178,6 +224,7 @@
                 "border": "none",
                 "border_width": 1,
                 "border_opacity": 100,
+                "border_color": "",
                 "border_radius": 16,
                 "padding-block-start": 0,
                 "padding-block-end": 0,
@@ -200,6 +247,7 @@
                 "letter_spacing": "normal",
                 "case": "none",
                 "wrap": "pretty",
+                "text_color": "",
                 "background": false,
                 "background_color": "#00000026",
                 "corner_radius": 0,
@@ -225,6 +273,7 @@
                 "line_height": "normal",
                 "letter_spacing": "normal",
                 "case": "none",
+                "text_color": "",
                 "padding-block-start": 0,
                 "padding-block-end": 0,
                 "padding-inline-start": 0,
@@ -256,6 +305,7 @@
         "section_width": "page-width",
         "horizontal_alignment": "flex-start",
         "gap": 32,
+        "background_color": "",
         "padding-block-start": 88,
         "padding-block-end": 0
       }
@@ -287,11 +337,22 @@
         "p1",
         "p2"
       ],
-      "settings": {}
+      "settings": {
+        "image": "shopify://shop_images/IMG_6713.heic",
+        "eyebrow": "About us",
+        "heading": "Made by dog people, for dog people",
+        "text": "Ruffo started with one very opinionated schnauzer who ate too fast and got bored indoors. We test every product with real dogs, at real mealtimes and on rainy days at home, before it reaches your cart.",
+        "button_label": "Read our story",
+        "button_link": ""
+      }
     },
     "ruffo_signup": {
       "type": "ruffo-signup",
-      "settings": {}
+      "settings": {
+        "heading": "Get [10]% off your first order",
+        "text": "Join the pack for new arrivals, enrichment ideas and one friendly email a week. Unsubscribe any time.",
+        "button_label": "Sign me up"
+      }
     }
   },
   "order": [
