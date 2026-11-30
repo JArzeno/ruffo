@@ -20,8 +20,8 @@
             "text": "Free shipping on orders over [$XX] \u00b7 Easy returns \u00b7 Treats for every tail",
             "link": "",
             "font": "var(--font-subheading--family)",
-            "font_size": "0.9375rem",
-            "weight": "800",
+            "font_size": "1rem",
+            "weight": "900",
             "letter_spacing": "normal",
             "case": "none"
           },
