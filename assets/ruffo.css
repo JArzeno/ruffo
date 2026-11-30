@@ -681,3 +681,11 @@ cart-icon.header-actions__cart-icon.header-actions__cart-icon--has-cart svg { ma
   .dialog-thumbnails-list__thumbnail[aria-selected='true'] { border-color: var(--ruffo-red) !important; box-shadow: 2px 2px 0 var(--ruffo-ink); }
   .dialog-thumbnails-list::after { display: none !important; }
 }
+
+/* Hero mascot: rounded frame on desktop, hidden on mobile */
+.ruffo-hero__media img {
+  border-radius: 32px; border: 3px solid var(--ruffo-ink); box-shadow: 6px 6px 0 var(--ruffo-ink); background: var(--ruffo-cream);
+}
+@media (max-width: 749px) {
+  .ruffo-hero__media { display: none; }
+}
