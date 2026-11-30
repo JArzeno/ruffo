@@ -390,7 +390,7 @@ media-gallery .media-gallery__grid, media-gallery slideshow-component, .product-
 media-gallery { display: block; background: #fff; border: 3px solid var(--ruffo-ink); border-radius: 24px; box-shadow: 6px 6px 0 var(--ruffo-ink); padding: 16px; overflow: hidden; }
 media-gallery img, media-gallery .product-media { border-radius: 16px; }
 /* Buy buttons */
-.product-details .add-to-cart-button, .product-details .product-form-buttons .button {
+.product-details .add-to-cart-button, .product-details .product-form-buttons .button:not(.quantity-minus):not(.quantity-plus) {
   font-family: var(--font-heading--family); font-size: 22px; padding-block: 16px; border: 3px solid var(--ruffo-ink); border-radius: 999px; box-shadow: 4px 4px 0 var(--ruffo-ink);
 }
 .product-details .add-to-cart-button { background: var(--ruffo-red); color: #fff; }
@@ -414,3 +414,28 @@ media-gallery .slideshow-controls__thumbnails .slideshow-control[aria-selected='
   background: var(--ruffo-yellow); box-shadow: 3px 3px 0 var(--ruffo-ink);
 }
 media-gallery .slideshow-controls__thumbnails .slideshow-control:hover { background: var(--ruffo-yellow); }
+
+/* Gallery sizing and thumbnails, round 2 */
+media-gallery { --gallery-aspect-ratio: 8 / 7 !important; max-width: 640px; }
+media-gallery .slideshow-controls__thumbnails {
+  display: flex !important; flex-wrap: wrap; gap: 14px !important; width: 100%; margin: 0; padding: 16px 0 0 !important;
+}
+media-gallery .slideshow-controls__thumbnails .slideshow-control {
+  width: 88px !important; height: 88px !important; flex: 0 0 88px; aspect-ratio: 1 / 1;
+}
+@media (max-width: 749px) {
+  media-gallery .slideshow-controls__thumbnails .slideshow-control { width: 64px !important; height: 64px !important; flex-basis: 64px; }
+}
+
+/* Quantity selector: one clean pill, no borders on the +/- buttons */
+.product-details .quantity-selector {
+  border: 3px solid var(--ruffo-ink) !important; border-radius: 999px !important; background: #fff !important; overflow: hidden; min-height: 56px;
+}
+.product-details .quantity-selector :is(.quantity-minus, .quantity-plus) {
+  border: 0 !important; box-shadow: none !important; background: transparent !important; border-radius: 0 !important;
+  font-family: var(--font-body--family); color: var(--ruffo-ink) !important; width: 48px; height: 100%; min-height: 52px; padding: 0;
+}
+.product-details .quantity-selector :is(.quantity-minus, .quantity-plus):hover { background: var(--ruffo-yellow) !important; }
+.product-details .quantity-selector input[type='number'] {
+  border: 0 !important; box-shadow: none !important; background: transparent !important; font-weight: 900; font-size: 20px; color: var(--ruffo-ink);
+}
