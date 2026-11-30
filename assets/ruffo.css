@@ -515,3 +515,26 @@ media-gallery .slideshow-controls__thumbnails .slideshow-control:hover { border-
   .ruffo-reviews { gap: 24px; }
   .ruffo-reviews__summary { padding: 22px; }
 }
+
+/* Cart pill with items: count badge sits inside the pill instead of covering it */
+cart-icon.header-actions__cart-icon {
+  --cart-bubble-background: #fff7e3;
+  --cart-bubble-text: #231f20;
+}
+cart-icon.header-actions__cart-icon .cart-bubble {
+  position: relative !important; top: auto !important; inset-inline-end: auto !important;
+  width: 24px !important; height: 24px; aspect-ratio: 1; flex: none; margin-inline-start: 4px;
+  background: transparent !important; color: var(--ruffo-ink) !important;
+}
+cart-icon.header-actions__cart-icon .cart-bubble.visually-hidden { position: absolute !important; }
+cart-icon.header-actions__cart-icon .cart-bubble__background {
+  position: absolute; inset: 0; border-radius: 50% !important;
+  background: var(--ruffo-cream) !important; border: 2px solid var(--ruffo-ink);
+}
+cart-icon.header-actions__cart-icon .cart-bubble__text { font-family: var(--font-body--family); font-weight: 900; font-size: 13px; color: var(--ruffo-ink); }
+cart-icon.header-actions__cart-icon.header-actions__cart-icon--has-cart svg { mask: none !important; }
+@media (max-width: 749px) {
+  cart-icon.header-actions__cart-icon .cart-bubble {
+    position: absolute !important; top: -6px !important; inset-inline-end: -6px !important; margin: 0; width: 22px !important; height: 22px;
+  }
+}
