@@ -29,6 +29,7 @@
             "slideshow_mobile_controls_style": "thumbnails",
             "thumbnail_position": "bottom",
             "thumbnail_width": 72,
+            "thumbnail_radius": 16,
             "aspect_ratio": "1",
             "constrain_to_viewport": false,
             "media_fit": "cover",
@@ -40,8 +41,7 @@
             "padding-block-start": 0,
             "padding-block-end": 0,
             "padding-inline-start": 0,
-            "padding-inline-end": 0,
-            "thumbnail_radius": 16
+            "padding-inline-end": 0
           },
           "blocks": {}
         },
@@ -260,8 +260,8 @@
                       "type": "text",
                       "settings": {
                         "text": "{{ closest.product.description }}",
-                        "type_preset": "rte",
-                        "width": "100%"
+                        "width": "100%",
+                        "type_preset": "rte"
                       },
                       "blocks": {}
                     }
@@ -302,7 +302,6 @@
           ]
         }
       },
-      "block_order": [],
       "settings": {
         "content_width": "content-center-aligned",
         "desktop_media_position": "left",
@@ -355,8 +354,6 @@
     },
     "ruffo_reviews": {
       "type": "ruffo-reviews",
-      "blocks": {},
-      "block_order": [],
       "settings": {}
     },
     "product_recommendations_qggXJq": {
