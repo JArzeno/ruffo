@@ -239,16 +239,13 @@
                     "icon": "none"
                   },
                   "blocks": {
-                    "row_shipping_t": {
-                      "type": "text",
-                      "settings": {
-                        "text": "<p>Orders ship from [LOCATION]. See our full return policy for details.</p>"
-                      },
-                      "blocks": {}
+                    "row_shipping_p": {
+                      "type": "ruffo-policies",
+                      "settings": {}
                     }
                   },
                   "block_order": [
-                    "row_shipping_t"
+                    "row_shipping_p"
                   ]
                 },
                 "row_details": {

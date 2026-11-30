@@ -1,0 +1,25 @@
+<div class="ruffo-policies" {{ block.shopify_attributes }}>
+  {% if block.settings.text != blank %}
+    <p>{{ block.settings.text }}</p>
+  {% endif %}
+  {%- assign shipping = shop.shipping_policy -%}
+  {%- assign refund = shop.refund_policy -%}
+  {% if shipping != blank or refund != blank %}
+    <ul class="ruffo-policies__links">
+      {% if shipping != blank %}<li><a href="{{ shipping.url }}">{{ shipping.title }}</a></li>{% endif %}
+      {% if refund != blank %}<li><a href="{{ refund.url }}">{{ refund.title }}</a></li>{% endif %}
+    </ul>
+  {% endif %}
+</div>
+
+{% schema %}
+{
+  "name": "Shipping and returns",
+  "tag": null,
+  "settings": [
+    { "type": "textarea", "id": "text", "label": "Text", "default": "Shipping costs and delivery times are calculated at checkout. Track your order anytime from your account." },
+    { "type": "paragraph", "content": "Links to your Shipping policy and Refund policy show automatically when they are set in Settings > Policies." }
+  ],
+  "presets": [ { "name": "Shipping and returns" } ]
+}
+{% endschema %}
