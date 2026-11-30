@@ -605,3 +605,22 @@ cart-icon.header-actions__cart-icon.header-actions__cart-icon--has-cart svg { ma
 .ruffo-policies__links { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px 20px; }
 .ruffo-policies__links a { font-weight: 800; color: var(--ruffo-ink); text-decoration: underline; }
 .ruffo-policies__links a:hover { color: var(--ruffo-red); }
+
+/* Product cards: one card, not two. The outer wrapper is plain, the bordered inner panel is the card. */
+.product-card {
+  background: transparent !important; box-shadow: none !important; padding: 0 !important;
+  border-radius: 0 !important; overflow: visible !important;
+}
+.product-card__content {
+  background: #fff; border: 3px solid var(--ruffo-ink) !important; border-radius: 24px !important;
+  box-shadow: 6px 6px 0 var(--ruffo-ink); height: 100%; box-sizing: border-box;
+}
+/* Quick add: compact pill that sits inside the image corner */
+.product-card .quick-add { --quick-add-offset: 10px; }
+.product-card button.quick-add__button, .product-card button.quick-add__button:disabled {
+  inset-inline-end: 10px !important; inset-block-end: 10px !important; max-width: calc(100% - 20px) !important;
+  padding: 5px 14px 5px 6px !important; font-size: 15px !important; line-height: 1; gap: 2px;
+  border-width: 2px !important; box-shadow: 2px 2px 0 var(--ruffo-ink) !important; overflow: hidden;
+}
+.product-card button.quick-add__button .add-to-cart-icon { width: 28px; height: 28px; }
+.product-card button.quick-add__button:hover { scale: 1.03; }

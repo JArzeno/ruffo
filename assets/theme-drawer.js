@@ -4,7 +4,7 @@ import { isClickedOutside, lockScroll, onAnimationEnd, unlockScroll } from '@the
 import { getScrollTop, scrollTo } from '@theme/scroll-container';
 
 /** Viewport width below which the drawer opens as a modal overlay (no squeeze). */
-const MODAL_BREAKPOINT = 990;
+const MODAL_BREAKPOINT = 100000; // Ruffo: drawers always open as an overlay, never squeeze the page
 
 /**
  * A drawer that opens from the right side.
