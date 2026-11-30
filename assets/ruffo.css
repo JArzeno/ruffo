@@ -355,3 +355,26 @@ product-recommendations, .product-recommendations { display: block; }
 .product-card .product-card__link { border-radius: 16px; }
 .product-card :is(.product-title, [class*='product-title'], .product-card__title, h3, p) { padding-inline: 0; }
 .resource-list, .resource-list__grid, .product-grid { column-gap: 24px; }
+
+/* Search modal, round 2 */
+.search-modal__content, .search-modal__content .predictive-search, .search-modal__content .color-custom-popover,
+.predictive-search-form__content-wrapper, .predictive-search-form__content, .predictive-search-form__footer {
+  background: var(--ruffo-cream) !important; color: var(--ruffo-ink) !important;
+}
+.search-modal__content { border: 0 !important; border-bottom: 3px solid var(--ruffo-ink) !important; border-radius: 0 0 28px 28px !important; box-shadow: 0 6px 0 var(--ruffo-ink); }
+.predictive-search-form__header { background: var(--ruffo-cream) !important; border-bottom: 0 !important; padding: 20px 24px; }
+.predictive-search-form__header-inner { background: #fff !important; }
+.predictive-search-results__title, .predictive-search-results__resource-header h2, .predictive-search-results__resource-header h3 {
+  font-family: var(--font-heading--family) !important; font-size: 28px !important; font-weight: 400 !important; color: var(--ruffo-ink) !important; text-transform: none !important; letter-spacing: 0;
+}
+/* Results: simple tiles, no double border or shadow, no clipping */
+.predictive-search-results__card .product-card, .predictive-search-results__card .resource-card, .predictive-search-results__card {
+  border: 0 !important; box-shadow: none !important; background: transparent !important; padding: 0 !important; overflow: visible !important; border-radius: 0 !important;
+}
+.predictive-search-results__card img, .predictive-search-results__card .product-media, .predictive-search-results__card .card-gallery {
+  border: 3px solid var(--ruffo-ink); border-radius: 16px; background: #fff; overflow: hidden;
+}
+.predictive-search-results__card :is(.product-title, h3, h4, p, span) { color: var(--ruffo-ink); font-weight: 800; }
+.predictive-search-results__wrapper, .predictive-search-results__wrapper-products { gap: 20px; padding-inline: 4px; }
+.predictive-search-results__card .quick-add, .predictive-search-results__card button.quick-add__button { display: none !important; }
+.predictive-search-form__footer { border-top: 3px solid var(--ruffo-ink); }
