@@ -1,0 +1,18 @@
+<ul class="ruffo-info-box" {{ block.shopify_attributes }}>
+  {% if block.settings.delivery != blank %}<li><strong>Delivery:</strong> {{ block.settings.delivery }}</li>{% endif %}
+  {% if block.settings.returns != blank %}<li><strong>Returns:</strong> {{ block.settings.returns }}</li>{% endif %}
+  {% if block.settings.checkout != blank %}<li><strong>Checkout:</strong> {{ block.settings.checkout }}</li>{% endif %}
+</ul>
+
+{% schema %}
+{
+  "name": "Ruffo info box",
+  "tag": null,
+  "settings": [
+    { "type": "text", "id": "delivery", "label": "Delivery", "default": "Ships in [X] business days. Free over [$XX]." },
+    { "type": "text", "id": "returns", "label": "Returns", "default": "Unopened items can be returned within [XX] days." },
+    { "type": "text", "id": "checkout", "label": "Checkout", "default": "Secure payment. Pay in full or in parts." }
+  ],
+  "presets": [ { "name": "Ruffo info box" } ]
+}
+{% endschema %}

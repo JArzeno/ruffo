@@ -1,0 +1,9 @@
+<nav class="ruffo-wrap ruffo-crumbs" style="padding-top:28px;margin-bottom:22px" aria-label="Breadcrumb" {{ section.shopify_attributes }}>
+  <a href="{{ routes.root_url }}">Home</a>
+  {%- if collection != blank %} / <a href="{{ collection.url }}">{{ collection.title }}</a>{% endif %}
+  {%- if product != blank %} / <span>{{ product.title }}</span>{% endif %}
+</nav>
+
+{% schema %}
+{ "name": "Ruffo breadcrumb", "presets": [ { "name": "Ruffo breadcrumb" } ] }
+{% endschema %}

@@ -1,0 +1,21 @@
+{%- liquid
+  assign product_resource = closest.product
+  assign badge = block.settings.text
+  if badge == blank
+    assign badge = product_resource.tags | first
+  endif
+-%}
+{% if badge != blank %}
+  <span class="ruffo-badge" {{ block.shopify_attributes }}>{{ badge }}</span>
+{% endif %}
+
+{% schema %}
+{
+  "name": "Ruffo badge",
+  "tag": null,
+  "settings": [
+    { "type": "text", "id": "text", "label": "Text", "info": "Leave empty to show the product's first tag." }
+  ],
+  "presets": [ { "name": "Ruffo badge" } ]
+}
+{% endschema %}

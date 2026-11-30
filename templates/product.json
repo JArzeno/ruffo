@@ -9,6 +9,10 @@
  */
 {
   "sections": {
+    "ruffo_breadcrumb": {
+      "type": "ruffo-breadcrumb",
+      "settings": {}
+    },
     "main": {
       "type": "product-information",
       "blocks": {
@@ -111,8 +115,8 @@
                     "width": "fit-content",
                     "max_width": "normal",
                     "alignment": "left",
-                    "type_preset": "h3",
-                    "font": "var(--font-body--family)",
+                    "type_preset": "h1",
+                    "font": "var(--font-heading--family)",
                     "font_size": "1rem",
                     "line_height": "normal",
                     "letter_spacing": "normal",
@@ -156,9 +160,16 @@
                     "show_number": true
                   },
                   "blocks": {}
+                },
+                "badge": {
+                  "type": "ruffo-badge",
+                  "settings": {
+                    "text": ""
+                  }
                 }
               },
               "block_order": [
+                "badge",
                 "text_xpVMaM",
                 "review_stars",
                 "price_tVjtKg"
@@ -310,13 +321,18 @@
                 "row_ingredients",
                 "row_shipping"
               ]
+            },
+            "info_box": {
+              "type": "ruffo-info-box",
+              "settings": {}
             }
           },
           "block_order": [
             "group_icgrde",
+            "text_aEtTtq",
             "variant_picker_R3rGDr",
             "buy_buttons_eYQEYi",
-            "text_aEtTtq",
+            "info_box",
             "accordion_ruffo"
           ]
         }
@@ -515,6 +531,7 @@
     }
   },
   "order": [
+    "ruffo_breadcrumb",
     "main",
     "ruffo_features",
     "ruffo_reviews",
