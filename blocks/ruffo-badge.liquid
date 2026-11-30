@@ -5,8 +5,11 @@
     assign badge = product_resource.tags | first
   endif
 -%}
-{% if badge != blank %}
-  <span class="ruffo-badge" {{ block.shopify_attributes }}>{{ badge }}</span>
+{% if badge != blank or block.settings.show_free_shipping %}
+  <div class="ruffo-badges" {{ block.shopify_attributes }}>
+    {% if badge != blank %}<span class="ruffo-badge">{{ badge }}</span>{% endif %}
+    {% if block.settings.show_free_shipping %}<span class="ruffo-badge ruffo-badge--shipping">{{ block.settings.shipping_text }}</span>{% endif %}
+  </div>
 {% endif %}
 
 {% schema %}
@@ -14,7 +17,9 @@
   "name": "Ruffo badge",
   "tag": null,
   "settings": [
-    { "type": "text", "id": "text", "label": "Text", "info": "Leave empty to show the product's first tag." }
+    { "type": "text", "id": "text", "label": "Text", "info": "Leave empty to show the product's first tag." },
+    { "type": "checkbox", "id": "show_free_shipping", "label": "Show free shipping label", "default": true },
+    { "type": "text", "id": "shipping_text", "label": "Free shipping label", "default": "Free shipping" }
   ],
   "presets": [ { "name": "Ruffo badge" } ]
 }

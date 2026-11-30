@@ -706,3 +706,12 @@ cart-icon.header-actions__cart-icon.header-actions__cart-icon--has-cart svg { ma
   display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; margin: 0;
 }
 .menu-drawer__featured-content-list-item .resource-card__subtext { font-weight: 900; font-size: 15px; color: var(--ruffo-ink); margin: 0; }
+
+/* Product badges + free shipping label */
+.ruffo-badges { display: flex; flex-wrap: wrap; gap: 8px; }
+.ruffo-badge--shipping { background: #fff; }
+.ruffo-badge--shipping::before {
+  content: ''; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--ruffo-red); margin-inline-end: 6px; vertical-align: middle;
+}
+/* Product page: no "Quantity" label above the selector */
+.product-details .quantity-label { display: none !important; }

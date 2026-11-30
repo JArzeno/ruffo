@@ -17,7 +17,7 @@
         "announcement_BxgCk9": {
           "type": "_announcement",
           "settings": {
-            "text": "Free shipping on orders over [$XX] \u00b7 Easy returns \u00b7 Treats for every tail",
+            "text": "Free shipping on every order \u00b7 Easy returns \u00b7 Calm dogs, happy homes",
             "link": "",
             "font": "var(--font-subheading--family)",
             "font_size": "1rem",

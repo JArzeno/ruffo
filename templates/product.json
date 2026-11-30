@@ -165,7 +165,8 @@
                 "badge": {
                   "type": "ruffo-badge",
                   "settings": {
-                    "text": ""
+                    "text": "",
+                    "show_free_shipping": true
                   }
                 }
               },
@@ -319,29 +320,29 @@
         "f0": {
           "type": "feature",
           "settings": {
-            "title": "Real chicken first",
-            "text": "Chicken is the first ingredient, with no fillers or artificial colors."
+            "title": "Slows down mealtime",
+            "text": "Turns gulping into a slower, calmer meal."
           }
         },
         "f1": {
           "type": "feature",
           "settings": {
-            "title": "Crunchy and light",
-            "text": "Baked, not fried. Small bites that are easy to break for small dogs."
+            "title": "Keeps busy minds busy",
+            "text": "Licking, sniffing and solving give your dog a job to do indoors."
           }
         },
         "f2": {
           "type": "feature",
           "settings": {
-            "title": "Gentle on tummies",
-            "text": "One protein and simple ingredients make it easy to introduce."
+            "title": "Helps them settle",
+            "text": "Repetitive licking and sniffing help dogs unwind after a busy day."
           }
         },
         "f3": {
           "type": "feature",
           "settings": {
-            "title": "Stays fresh",
-            "text": "Resealable bag keeps bites crisp between treat time."
+            "title": "Easy to clean",
+            "text": "Simple to rinse and ready for the next round."
           }
         }
       },

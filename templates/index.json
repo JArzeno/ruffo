@@ -15,7 +15,7 @@
         "t0": {
           "type": "trust",
           "settings": {
-            "text": "Secure checkout"
+            "text": "Free shipping on every order"
           }
         },
         "t1": {
@@ -44,37 +44,25 @@
         "c0": {
           "type": "category",
           "settings": {
-            "description": "Dry, wet and fresh"
+            "description": "Calm licking for busy minds"
           }
         },
         "c1": {
           "type": "category",
           "settings": {
-            "description": "Training, chews and bites"
+            "description": "Slow down fast eaters"
           }
         },
         "c2": {
           "type": "category",
           "settings": {
-            "description": "Fetch, tug and chew"
+            "description": "Sniff, search and unwind"
           }
         },
         "c3": {
           "type": "category",
           "settings": {
-            "description": "Rest, cozy and washable"
-          }
-        },
-        "c4": {
-          "type": "category",
-          "settings": {
-            "description": "Leads, harnesses, bags"
-          }
-        },
-        "c5": {
-          "type": "category",
-          "settings": {
-            "description": "Brushes, shampoo, nails"
+            "description": "Brain games for busy pups"
           }
         }
       },
@@ -82,9 +70,7 @@
         "c0",
         "c1",
         "c2",
-        "c3",
-        "c4",
-        "c5"
+        "c3"
       ],
       "settings": {}
     },
@@ -280,13 +266,13 @@
         "p0": {
           "type": "point",
           "settings": {
-            "text": "Ingredients checked by a vet"
+            "text": "Tested with real dogs at home"
           }
         },
         "p1": {
           "type": "point",
           "settings": {
-            "text": "Sizing guides for every breed and age"
+            "text": "Picked to calm, not to overexcite"
           }
         },
         "p2": {
