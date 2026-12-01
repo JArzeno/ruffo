@@ -794,3 +794,21 @@ cart-icon.header-actions__cart-icon.header-actions__cart-icon--has-cart svg { ma
 .blog-post-card__title-link { text-decoration: none; color: var(--ruffo-ink); }
 .blog-post-card__title-link:hover { color: var(--ruffo-red); }
 .blog-posts-container { gap: 28px !important; }
+
+/* Blog fixes after preview */
+.blog-post-details { display: flex !important; width: fit-content; margin-inline: auto !important; align-self: center; }
+.blog-post-content :is(h2, h3) { max-width: none !important; width: auto; text-wrap: pretty; }
+
+/* Mobile header: the wordmark collides with the icons on narrow phones, keep the mascot only */
+@media (max-width: 520px) {
+  .header-logo .ruffo-logo-word { display: none !important; }
+}
+
+/* Date chip: hug the text, one border only */
+.blog-post-details {
+  display: flex !important; width: fit-content !important; max-width: 100%; flex: 0 0 auto !important;
+  padding: 6px 16px !important; gap: 8px; line-height: 1.2; white-space: nowrap;
+}
+.blog-post-card .blog-post-details { margin-inline: 0 !important; align-self: flex-start; }
+/* Blog list: Horizon adds a thin border to posts without images; the card already has one */
+.blog-post-item, .blog-post-item:has(.blog-post-card) { border: 0 !important; outline: 0 !important; padding: 0 !important; }
