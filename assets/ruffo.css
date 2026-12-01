@@ -812,3 +812,11 @@ cart-icon.header-actions__cart-icon.header-actions__cart-icon--has-cart svg { ma
 .blog-post-card .blog-post-details { margin-inline: 0 !important; align-self: flex-start; }
 /* Blog list: Horizon adds a thin border to posts without images; the card already has one */
 .blog-post-item, .blog-post-item:has(.blog-post-card) { border: 0 !important; outline: 0 !important; padding: 0 !important; }
+
+/* Text links in content use brand red (Horizon's own link color loads later, so force it) */
+.rte a:not(.button), .blog-post-content a:not(.button), .product-short-description a, .ruffo-policies a, .accordion .rte a {
+  color: var(--ruffo-red) !important; font-weight: 800; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 2px;
+}
+.rte a:not(.button):hover, .blog-post-content a:not(.button):hover { color: var(--ruffo-ink) !important; }
+.ruffo-crumbs a { color: var(--ruffo-ink); text-decoration: underline; text-underline-offset: 3px; }
+.ruffo-crumbs a:hover { color: var(--ruffo-red); }
