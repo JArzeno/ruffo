@@ -11,13 +11,16 @@
         {% assign menu = section.settings[menu_key] %}
         <div>
           <h3 class="ruffo-footer__heading">{{ section.settings[heading_key] }}</h3>
-          {% if menu != blank and linklists[menu].links.size > 0 %}
-            <ul class="ruffo-footer__list">
+          <ul class="ruffo-footer__list">
+            {% if menu != blank %}
               {% for link in linklists[menu].links %}
                 <li><a href="{{ link.url }}">{{ link.title }}</a></li>
               {% endfor %}
-            </ul>
-          {% endif %}
+            {% endif %}
+            {% if i == 3 and section.settings.blog_label != blank %}
+              <li><a href="{{ section.settings.blog_url | default: '/blogs/news' }}">{{ section.settings.blog_label }}</a></li>
+            {% endif %}
+          </ul>
         </div>
       {% endfor %}
     </div>
@@ -42,7 +45,9 @@
     { "type": "text", "id": "heading_2", "label": "Column 2 heading", "default": "Help" },
     { "type": "link_list", "id": "menu_2", "label": "Column 2 menu", "default": "footer" },
     { "type": "text", "id": "heading_3", "label": "Column 3 heading", "default": "Ruffo" },
-    { "type": "link_list", "id": "menu_3", "label": "Column 3 menu" }
+    { "type": "link_list", "id": "menu_3", "label": "Column 3 menu" },
+    { "type": "text", "id": "blog_label", "label": "Blog link label (column 3)", "default": "Blog" },
+    { "type": "url", "id": "blog_url", "label": "Blog link", "info": "Defaults to /blogs/news" }
   ],
   "presets": [ { "name": "Ruffo footer" } ]
 }

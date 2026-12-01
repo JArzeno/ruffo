@@ -9,6 +9,10 @@
  */
 {
   "sections": {
+    "ruffo_breadcrumb": {
+      "type": "ruffo-breadcrumb",
+      "settings": {}
+    },
     "main": {
       "type": "main-blog",
       "blocks": {
@@ -108,6 +112,7 @@
     }
   },
   "order": [
+    "ruffo_breadcrumb",
     "main"
   ]
 }
