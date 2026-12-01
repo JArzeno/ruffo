@@ -866,3 +866,11 @@ cart-icon.header-actions__cart-icon.header-actions__cart-icon--has-cart svg { ma
   .ruffo-timeline__list::before { display: block; top: 0; bottom: 0; left: 0; right: auto; border-top: 0; border-left: 3px dashed var(--ruffo-ink); }
   .ruffo-story__text { font-size: 17px; }
 }
+
+/* Header actions: even 12px spacing, no white fill on the icon buttons */
+.header__column--right { gap: 12px !important; }
+.header__column--right > search-button, .header__column--right > header-actions { margin: 0 !important; }
+.header__column--right header-actions { gap: 12px !important; }
+.header__column--right .header-actions__action { margin: 0 !important; }
+.header__column--right .header-actions__action:not(:has(cart-icon)) { background: transparent !important; }
+.header__column--right .header-actions__action:not(:has(cart-icon)):hover { background: var(--ruffo-yellow) !important; }
