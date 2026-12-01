@@ -1,3 +1,4 @@
+{%- if section.blocks.size > 0 or product.metafields.reviews.rating.value != blank -%}
 <section id="reviews" class="ruffo-section ruffo-wrap" style="margin-top:96px" {{ section.shopify_attributes }}>
   <div class="ruffo-reviews">
     <div class="ruffo-card ruffo-reviews__summary">
@@ -12,6 +13,7 @@
     </div>
   </div>
 </section>
+{%- endif -%}
 
 {% schema %}
 {

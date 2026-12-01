@@ -8,8 +8,8 @@
       {% assign desc = collection.description | strip_html | truncate: 220 %}
       <p class="ruffo-collection-banner__text">{{ desc | default: section.settings.fallback_text }}</p>
     </div>
-    {% if section.settings.button_label != blank %}
-      <a class="button button-secondary" href="{{ section.settings.button_link | default: '#' }}">{{ section.settings.button_label }}</a>
+    {% if section.settings.button_label != blank and section.settings.button_link != blank %}
+      <a class="button button-secondary" href="{{ section.settings.button_link }}">{{ section.settings.button_label }}</a>
     {% endif %}
   </div>
   {% assign menu = section.settings.subcategories %}
@@ -22,6 +22,17 @@
     </nav>
   {% endif %}
 </section>
+
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": {{ request.origin | append: routes.root_url | json }} },
+      { "@type": "ListItem", "position": 2, "name": {{ collection.title | json }}, "item": {{ request.origin | append: collection.url | json }} }
+    ]
+  }
+</script>
 
 {% schema %}
 {
