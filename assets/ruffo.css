@@ -820,3 +820,7 @@ cart-icon.header-actions__cart-icon.header-actions__cart-icon--has-cart svg { ma
 .rte a:not(.button):hover, .blog-post-content a:not(.button):hover { color: var(--ruffo-ink) !important; }
 .ruffo-crumbs a { color: var(--ruffo-ink); text-decoration: underline; text-underline-offset: 3px; }
 .ruffo-crumbs a:hover { color: var(--ruffo-red); }
+.blog-post-card__content a:not(.blog-post-card__title-link) {
+  color: var(--ruffo-red) !important; font-weight: 800; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 2px;
+}
+.blog-post-card__content a:not(.blog-post-card__title-link):hover { color: var(--ruffo-ink) !important; }
