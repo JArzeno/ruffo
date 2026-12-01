@@ -58,11 +58,13 @@
             "gap": 28,
             "sticky_details_desktop": true,
             "background_media": "none",
+            "background_color": "",
             "video_position": "cover",
             "background_image_position": "cover",
             "border": "none",
             "border_width": 1,
             "border_opacity": 100,
+            "border_color": "",
             "border_radius": 0,
             "padding-block-start": 24,
             "padding-block-end": 24,
@@ -89,6 +91,7 @@
                 "height": "fit",
                 "custom_height": 100,
                 "background_media": "none",
+                "background_color": "",
                 "video_position": "cover",
                 "background_image_position": "cover",
                 "toggle_overlay": false,
@@ -98,6 +101,7 @@
                 "border": "none",
                 "border_width": 1,
                 "border_opacity": 100,
+                "border_color": "",
                 "border_radius": 0,
                 "link": "",
                 "open_in_new_tab": false,
@@ -108,6 +112,15 @@
                 "padding-inline-end": 0
               },
               "blocks": {
+                "badge": {
+                  "type": "ruffo-badge",
+                  "settings": {
+                    "text": "",
+                    "show_free_shipping": true,
+                    "shipping_text": "Free shipping"
+                  },
+                  "blocks": {}
+                },
                 "text_xpVMaM": {
                   "type": "text",
                   "name": "t:names.title",
@@ -123,6 +136,7 @@
                     "letter_spacing": "normal",
                     "case": "none",
                     "wrap": "pretty",
+                    "text_color": "",
                     "background": false,
                     "background_color": "#00000026",
                     "corner_radius": 0,
@@ -133,12 +147,24 @@
                   },
                   "blocks": {}
                 },
+                "review_stars": {
+                  "type": "review",
+                  "settings": {
+                    "stars_style": "shaded",
+                    "show_number": true,
+                    "text_color": "",
+                    "type_preset": "paragraph",
+                    "width": "100%",
+                    "alignment": "left"
+                  },
+                  "blocks": {}
+                },
                 "price_tVjtKg": {
                   "type": "price",
                   "settings": {
                     "show_sale_price_first": true,
                     "show_installments": true,
-                    "show_tax_info": true,
+                    "show_tax_info": false,
                     "type_preset": "paragraph",
                     "width": "100%",
                     "alignment": "left",
@@ -147,27 +173,13 @@
                     "line_height": "normal",
                     "letter_spacing": "normal",
                     "case": "none",
+                    "text_color": "",
                     "padding-block-start": 4,
                     "padding-block-end": 0,
                     "padding-inline-start": 0,
                     "padding-inline-end": 0
                   },
                   "blocks": {}
-                },
-                "review_stars": {
-                  "type": "review",
-                  "settings": {
-                    "stars_style": "shaded",
-                    "show_number": true
-                  },
-                  "blocks": {}
-                },
-                "badge": {
-                  "type": "ruffo-badge",
-                  "settings": {
-                    "text": "",
-                    "show_free_shipping": true
-                  }
                 }
               },
               "block_order": [
@@ -177,11 +189,25 @@
                 "price_tVjtKg"
               ]
             },
+            "short_description": {
+              "type": "ruffo-short-description",
+              "settings": {},
+              "blocks": {}
+            },
             "variant_picker_R3rGDr": {
               "type": "variant-picker",
               "settings": {
                 "variant_style": "buttons",
                 "show_swatches": false,
+                "option_label_text_color": "",
+                "variant_style_class": "default",
+                "custom_variant_background": "{{ settings.color_palette.background }}",
+                "custom_variant_text": "{{ settings.color_palette.foreground }}",
+                "custom_variant_border": "{{ settings.color_palette.foreground }}",
+                "selected_variant_style_class": "default",
+                "custom_selected_variant_background": "{{ settings.color_palette.foreground }}",
+                "custom_selected_variant_text": "{{ settings.color_palette.background }}",
+                "custom_selected_variant_border": "{{ settings.color_palette.foreground }}",
                 "alignment": "left",
                 "padding-block-start": 0,
                 "padding-block-end": 0,
@@ -194,8 +220,24 @@
               "type": "buy-buttons",
               "settings": {
                 "stacking": true,
+                "text_color": "",
                 "show_pickup_availability": false,
+                "show_physical_stores": true,
                 "gift_card_form": true,
+                "recipient_button_style": "default",
+                "recipient_button_background": "{{ settings.color_palette.background }}",
+                "recipient_button_text": "{{ settings.color_palette.foreground }}",
+                "recipient_button_border": "{{ settings.color_palette.foreground }}",
+                "selected_recipient_button_style": "default",
+                "selected_recipient_button_background": "{{ settings.color_palette.foreground }}",
+                "selected_recipient_button_text": "{{ settings.color_palette.background }}",
+                "selected_recipient_button_border": "{{ settings.color_palette.foreground }}",
+                "input_style": "default",
+                "input_background_color": "{{ settings.color_palette.background }}",
+                "input_text_color": "{{ settings.color_palette.foreground }}",
+                "input_border_color": "{{ settings.color_palette.foreground }}",
+                "border_width": 1,
+                "border_radius": 0,
                 "padding-block-start": 0,
                 "padding-block-end": 0,
                 "padding-inline-start": 0,
@@ -205,14 +247,24 @@
                 "quantity": {
                   "type": "quantity",
                   "static": true,
-                  "settings": {},
+                  "settings": {
+                    "input_style": "default",
+                    "input_background_color": "{{ settings.color_palette.background }}",
+                    "input_text_color": "{{ settings.color_palette.foreground }}",
+                    "input_border_color": "{{ settings.color_palette.foreground }}",
+                    "border_width": 1,
+                    "border_radius": 0
+                  },
                   "blocks": {}
                 },
                 "add-to-cart": {
                   "type": "add-to-cart",
                   "static": true,
                   "settings": {
-                    "style_class": "button"
+                    "style_class": "button",
+                    "custom_button_background": "{{ settings.color_palette.foreground }}",
+                    "custom_button_text": "{{ settings.color_palette.background }}",
+                    "custom_button_border": "{{ settings.color_palette.background }}"
                   },
                   "blocks": {}
                 },
@@ -225,36 +277,49 @@
               },
               "block_order": []
             },
+            "subscribe": {
+              "type": "ruffo-subscribe",
+              "settings": {
+                "label": "Subscribe and save"
+              },
+              "blocks": {}
+            },
+            "info_box": {
+              "type": "ruffo-info-box",
+              "settings": {
+                "delivery": "Free shipping on every order.",
+                "returns": "Easy returns. See our refund policy for details.",
+                "checkout": "Secure payment. Pay in full or in parts."
+              },
+              "blocks": {}
+            },
             "accordion_ruffo": {
               "type": "accordion",
               "settings": {
                 "icon": "plus",
-                "dividers": true
+                "dividers": true,
+                "divider_color": "",
+                "type_preset": "h6",
+                "background_color": "",
+                "text_color": "",
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_color": "",
+                "border_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
               },
               "blocks": {
-                "row_shipping": {
-                  "type": "_accordion-row",
-                  "settings": {
-                    "heading": "Shipping and returns",
-                    "open_by_default": false,
-                    "icon": "none"
-                  },
-                  "blocks": {
-                    "row_shipping_p": {
-                      "type": "ruffo-policies",
-                      "settings": {}
-                    }
-                  },
-                  "block_order": [
-                    "row_shipping_p"
-                  ]
-                },
                 "row_details": {
                   "type": "_accordion-row",
                   "settings": {
                     "heading": "Details",
                     "open_by_default": true,
-                    "icon": "none"
+                    "icon": "none",
+                    "width": 20
                   },
                   "blocks": {
                     "row_details_t": {
@@ -262,7 +327,23 @@
                       "settings": {
                         "text": "{{ closest.product.description }}",
                         "width": "100%",
-                        "type_preset": "rte"
+                        "max_width": "normal",
+                        "alignment": "left",
+                        "type_preset": "rte",
+                        "font": "var(--font-body--family)",
+                        "font_size": "1rem",
+                        "line_height": "normal",
+                        "letter_spacing": "normal",
+                        "case": "none",
+                        "wrap": "pretty",
+                        "text_color": "",
+                        "background": false,
+                        "background_color": "#00000026",
+                        "corner_radius": 0,
+                        "padding-block-start": 0,
+                        "padding-block-end": 0,
+                        "padding-inline-start": 0,
+                        "padding-inline-end": 0
                       },
                       "blocks": {}
                     }
@@ -270,26 +351,33 @@
                   "block_order": [
                     "row_details_t"
                   ]
+                },
+                "row_shipping": {
+                  "type": "_accordion-row",
+                  "settings": {
+                    "heading": "Shipping and returns",
+                    "open_by_default": false,
+                    "icon": "none",
+                    "width": 20
+                  },
+                  "blocks": {
+                    "row_shipping_p": {
+                      "type": "ruffo-policies",
+                      "settings": {
+                        "text": "Shipping costs and delivery times are calculated at checkout. Track your order anytime from your account."
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "row_shipping_p"
+                  ]
                 }
               },
               "block_order": [
                 "row_details",
                 "row_shipping"
               ]
-            },
-            "info_box": {
-              "type": "ruffo-info-box",
-              "settings": {}
-            },
-            "subscribe": {
-              "type": "ruffo-subscribe",
-              "settings": {
-                "label": "Subscribe and save"
-              }
-            },
-            "short_description": {
-              "type": "ruffo-short-description",
-              "settings": {}
             }
           },
           "block_order": [
@@ -309,6 +397,8 @@
         "equal_columns": false,
         "limit_details_width": false,
         "gap": 48,
+        "enable_sticky_add_to_cart": true,
+        "background_color": "",
         "padding-block-start": 0,
         "padding-block-end": 0
       }
@@ -351,11 +441,15 @@
         "f2",
         "f3"
       ],
-      "settings": {}
+      "settings": {
+        "heading": "Why dogs love it"
+      }
     },
     "ruffo_reviews": {
       "type": "ruffo-reviews",
-      "settings": {}
+      "settings": {
+        "heading": "Reviews"
+      }
     },
     "product_recommendations_qggXJq": {
       "type": "product-recommendations",
@@ -375,6 +469,7 @@
             "letter_spacing": "normal",
             "case": "none",
             "wrap": "pretty",
+            "text_color": "",
             "background": false,
             "background_color": "#00000026",
             "corner_radius": 0,
@@ -391,9 +486,11 @@
           "static": true,
           "settings": {
             "product_card_gap": 10,
+            "background_color": "",
             "border": "solid",
             "border_width": 3,
             "border_opacity": 100,
+            "border_color": "",
             "border_radius": 24,
             "padding-block-start": 14,
             "padding-block-end": 16,
@@ -409,6 +506,7 @@
                 "border": "none",
                 "border_width": 1,
                 "border_opacity": 100,
+                "border_color": "",
                 "border_radius": 16,
                 "padding-block-start": 0,
                 "padding-block-end": 0,
@@ -431,6 +529,7 @@
                 "letter_spacing": "normal",
                 "case": "none",
                 "wrap": "pretty",
+                "text_color": "",
                 "background": false,
                 "background_color": "#00000026",
                 "corner_radius": 0,
@@ -455,6 +554,7 @@
                 "line_height": "normal",
                 "letter_spacing": "normal",
                 "case": "none",
+                "text_color": "",
                 "padding-block-start": 0,
                 "padding-block-end": 0,
                 "padding-inline-start": 0,
@@ -488,6 +588,7 @@
         "icons_shape": "none",
         "section_width": "page-width",
         "gap": 32,
+        "background_color": "",
         "padding-block-start": 96,
         "padding-block-end": 0
       }
