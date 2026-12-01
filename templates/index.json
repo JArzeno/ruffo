@@ -316,7 +316,7 @@
         "p0": {
           "type": "point",
           "settings": {
-            "text": "Tested with real dogs at home"
+            "text": "Every product tested with Ruffo first"
           }
         },
         "p1": {
@@ -341,9 +341,9 @@
         "image": "shopify://shop_images/IMG_6713.heic",
         "eyebrow": "About us",
         "heading": "Made by dog people, for dog people",
-        "text": "Ruffo started with one very opinionated schnauzer who ate too fast and got bored indoors. We test every product with real dogs, at real mealtimes and on rainy days at home, before it reaches your cart.",
+        "text": "Ruffo is a pandemic pup, born in 2020 with no dog park and no playdates. Lick mats, snuffle mats and puzzle feeders helped him settle at home. Now we share them with families like yours.",
         "button_label": "Read our story",
-        "button_link": ""
+        "button_link": "shopify://pages/about"
       }
     },
     "ruffo_signup": {

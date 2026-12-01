@@ -1,0 +1,52 @@
+<section class="ruffo-section ruffo-wrap ruffo-timeline" {{ section.shopify_attributes }}>
+  <div class="ruffo-section__head">
+    <h2 class="ruffo-display ruffo-section__title">{{ section.settings.heading }}</h2>
+  </div>
+  {% if section.settings.intro != blank %}<p class="ruffo-timeline__intro">{{ section.settings.intro }}</p>{% endif %}
+  <ol class="ruffo-timeline__list">
+    {% for block in section.blocks %}
+      <li class="ruffo-timeline__item" {{ block.shopify_attributes }}>
+        <span class="ruffo-timeline__year">{{ block.settings.year }}</span>
+        <div class="ruffo-card ruffo-timeline__card">
+          {% if block.settings.image != blank %}
+            <div class="ruffo-timeline__media">
+              {{ block.settings.image | image_url: width: 800 | image_tag: loading: 'lazy', alt: block.settings.image.alt | default: block.settings.title }}
+            </div>
+          {% else %}
+            <div class="ruffo-timeline__media ruffo-timeline__media--empty" aria-hidden="true">
+              <img src="{{ 'ruffo-logo.png' | asset_url }}" alt="" width="160" height="160" loading="lazy">
+            </div>
+          {% endif %}
+          <div class="ruffo-timeline__body">
+            <h3 class="ruffo-timeline__title">{{ block.settings.title }}</h3>
+            <p class="ruffo-timeline__text">{{ block.settings.text }}</p>
+          </div>
+        </div>
+      </li>
+    {% endfor %}
+  </ol>
+</section>
+
+{% schema %}
+{
+  "name": "Ruffo through the years",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Ruffo through the years" },
+    { "type": "textarea", "id": "intro", "label": "Intro" }
+  ],
+  "blocks": [
+    {
+      "type": "moment",
+      "name": "Moment",
+      "settings": [
+        { "type": "text", "id": "year", "label": "Year or label", "default": "2020" },
+        { "type": "text", "id": "title", "label": "Title", "default": "A pandemic puppy" },
+        { "type": "textarea", "id": "text", "label": "Text", "default": "Ruffo joins the family during lockdown." },
+        { "type": "image_picker", "id": "image", "label": "Photo" }
+      ]
+    }
+  ],
+  "max_blocks": 8,
+  "presets": [ { "name": "Ruffo through the years", "blocks": [ { "type": "moment" }, { "type": "moment" }, { "type": "moment" } ] } ]
+}
+{% endschema %}
