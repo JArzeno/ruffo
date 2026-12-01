@@ -349,7 +349,7 @@
     "ruffo_signup": {
       "type": "ruffo-signup",
       "settings": {
-        "heading": "Get [10]% off your first order",
+        "heading": "Get 10% off your first order",
         "text": "Join the pack for new arrivals, enrichment ideas and one friendly email a week. Unsubscribe any time.",
         "button_label": "Sign me up"
       }
