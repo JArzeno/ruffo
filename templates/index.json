@@ -14,18 +14,21 @@
       "blocks": {
         "t0": {
           "type": "trust",
+          "disabled": true,
           "settings": {
             "text": "Free shipping on every order"
           }
         },
         "t1": {
           "type": "trust",
+          "disabled": true,
           "settings": {
             "text": "Easy returns"
           }
         },
         "t2": {
           "type": "trust",
+          "disabled": true,
           "settings": {
             "text": "Reviewed by real dog owners"
           }

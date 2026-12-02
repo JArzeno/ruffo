@@ -17,7 +17,7 @@
         "announcement_BxgCk9": {
           "type": "_announcement",
           "settings": {
-            "text": "Free shipping on every order · Easy returns · Calm dogs, happy homes",
+            "text": "Free Shipping on orders over $35 · Easy returns · Calm dogs, happy homes",
             "link": "",
             "font": "var(--font-subheading--family)",
             "font_size": "1rem",
