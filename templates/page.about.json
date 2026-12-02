@@ -11,21 +11,22 @@
   "sections": {
     "story": {
       "type": "ruffo-story",
-      "settings": {}
+      "settings": {
+        "eyebrow": "About us",
+        "heading": "Meet Ruffo, our pandemic pup",
+        "text": "<p>Ruffo was born in 2020, the year everyone stayed home. So did he. No dog park, no puppy playdates, no new dog friends. Just us.</p><p>He grew up glued to our side, a full member of the family, and a little unsure around other dogs.</p>"
+      }
     },
     "timeline": {
       "type": "ruffo-timeline",
-      "settings": {
-        "heading": "Ruffo through the years",
-        "intro": "From lockdown puppy to calm, happy family dog."
-      },
       "blocks": {
         "m0": {
           "type": "moment",
           "settings": {
             "year": "2020",
             "title": "A pandemic puppy",
-            "text": "Ruffo joins the family in the middle of lockdown. His whole world is our home and the people in it."
+            "text": "Ruffo joins the family in the middle of lockdown. His whole world is our home and the people in it.",
+            "image": "shopify://shop_images/ruffo-kid.jpg"
           }
         },
         "m1": {
@@ -33,7 +34,8 @@
           "settings": {
             "year": "2021",
             "title": "Always by our side",
-            "text": "Few walks with other dogs and lots of time with us. He follows us from room to room and gets restless when we are busy."
+            "text": "Few walks with other dogs and lots of time with us. He follows us from room to room and gets restless when we are busy.",
+            "image": "shopify://shop_images/IMG_8819.jpg"
           }
         },
         "m2": {
@@ -41,7 +43,8 @@
           "settings": {
             "year": "2022",
             "title": "Finding what helps",
-            "text": "We start trying lick mats, snuffle mats and puzzle feeders. Slower meals and a little job to do help him settle."
+            "text": "We start trying lick mats, snuffle mats and puzzle feeders. Slower meals and a little job to do help him settle.",
+            "image": "shopify://shop_images/IMG_8617.jpg"
           }
         },
         "m3": {
@@ -49,7 +52,8 @@
           "settings": {
             "year": "Today",
             "title": "Ruffo Store",
-            "text": "We learned Ruffo is not the only one. Many dogs feel anxious or bored at home, so we started Ruffo to share what helped him."
+            "text": "We learned Ruffo is not the only one. Many dogs feel anxious or bored at home, so we started Ruffo to share what helped him.",
+            "image": "shopify://shop_images/IMG_6713.heic"
           }
         }
       },
@@ -58,17 +62,14 @@
         "m1",
         "m2",
         "m3"
-      ]
+      ],
+      "settings": {
+        "heading": "Ruffo through the years",
+        "intro": "From lockdown puppy to calm, happy family dog."
+      }
     },
     "mission": {
       "type": "ruffo-about",
-      "settings": {
-        "eyebrow": "Our goal",
-        "heading": "Care for the dog who is family",
-        "text": "Ruffo showed us that a dog who feels calm at home is a happier dog. Our goal is to help other dog owners find products chosen with care, for the pup who is part of their family.",
-        "button_label": "Shop enrichment",
-        "button_link": "shopify://collections/all"
-      },
       "blocks": {
         "p0": {
           "type": "point",
@@ -93,7 +94,14 @@
         "p0",
         "p1",
         "p2"
-      ]
+      ],
+      "settings": {
+        "eyebrow": "Our goal",
+        "heading": "Care for the dog who is family",
+        "text": "Ruffo showed us that a dog who feels calm at home is a happier dog. Our goal is to help other dog owners find products chosen with care, for the pup who is part of their family.",
+        "button_label": "Shop enrichment",
+        "button_link": "shopify://collections/all"
+      }
     },
     "signup": {
       "type": "ruffo-signup",
