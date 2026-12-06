@@ -16,21 +16,21 @@
           "type": "trust",
           "disabled": true,
           "settings": {
-            "text": "Free shipping on every order"
+            "text": "$4.99 US shipping · Free over $35"
           }
         },
         "t1": {
           "type": "trust",
           "disabled": true,
           "settings": {
-            "text": "Easy returns"
+            "text": "Returns accepted within the policy window"
           }
         },
         "t2": {
           "type": "trust",
           "disabled": true,
           "settings": {
-            "text": "Reviewed by real dog owners"
+            "text": "Curated dog enrichment toys"
           }
         }
       },
@@ -319,13 +319,13 @@
         "p0": {
           "type": "point",
           "settings": {
-            "text": "Every product tested with Ruffo first"
+            "text": "Curated by a dog owner"
           }
         },
         "p1": {
           "type": "point",
           "settings": {
-            "text": "Picked to calm, not to overexcite"
+            "text": "Picked for mealtime and play enrichment"
           }
         },
         "p2": {
@@ -343,8 +343,8 @@
       "settings": {
         "image": "shopify://shop_images/IMG_6713.heic",
         "eyebrow": "About us",
-        "heading": "Made by dog people, for dog people",
-        "text": "Ruffo is a pandemic pup, born in 2020 with no dog park and no playdates. Lick mats, snuffle mats and puzzle feeders helped him settle at home. Now we share them with families like yours.",
+        "heading": "A small shop named after Ruffo",
+        "text": "Ruffo is our dog, and this small online shop is named after him. We curate lick mats, snuffle mats and puzzle feeders made and shipped by partner suppliers, and share them with dog families like yours.",
         "button_label": "Read our story",
         "button_link": "shopify://pages/about"
       }
