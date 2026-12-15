@@ -874,3 +874,85 @@ cart-icon.header-actions__cart-icon.header-actions__cart-icon--has-cart svg { ma
 .header__column--right .header-actions__action { margin: 0 !important; }
 .header__column--right .header-actions__action:not(:has(cart-icon)) { background: transparent !important; }
 .header__column--right .header-actions__action:not(:has(cart-icon)):hover { background: var(--ruffo-yellow) !important; }
+
+/* Collection + search grids: Horizon runs them edge to edge on mobile; keep the 16px page gutter (plus room for the card shadow) */
+@media (max-width: 749px) {
+  .collection-wrapper--full-width-on-mobile .product-grid,
+  .main-collection-grid .product-grid {
+    padding-inline: 16px 22px !important; column-gap: 14px !important; row-gap: 20px !important; box-sizing: border-box;
+  }
+  .collection-wrapper--full-width-on-mobile .product-card__content { padding: 10px !important; }
+}
+
+/* Variant options: compact pills that wrap, sized to their text, instead of one full-width row per option */
+.product-details .variant-option--buttons {
+  display: flex !important; flex-wrap: wrap; gap: 10px !important; grid-template-columns: none !important;
+}
+.product-details .variant-option--buttons legend { width: 100%; margin-block-end: 8px; }
+.product-details .variant-option--buttons .variant-option__button-label {
+  flex: 0 0 auto !important; width: auto !important; min-width: 0; min-height: 42px;
+  padding: 8px 16px !important; font-size: 15px; border-width: 2px !important; border-radius: 999px !important;
+  box-shadow: 2px 2px 0 var(--ruffo-ink);
+}
+
+/* PDP on mobile: keep the gallery card and its shadow inside the screen on every phone */
+html, body { overflow-x: clip; }
+@media (max-width: 749px) {
+  .product-information__media, .product-information__media media-gallery,
+  .product-information__media slideshow-component, .product-information__media slideshow-container {
+    min-width: 0; max-width: 100%; box-sizing: border-box;
+  }
+  .product-information__media media-gallery { padding-inline-end: 6px; }
+  media-gallery slideshow-container { box-shadow: 4px 4px 0 var(--ruffo-ink); }
+}
+
+/* Mobile menu: no brand bar, close button sits top-right in its own row, branded menu font */
+.ruffo-drawer-brand { display: none !important; }
+.menu-drawer > .menu-drawer__close-button {
+  position: static !important; align-self: flex-end; flex: none;
+  width: 44px !important; height: 44px !important; padding: 0 !important; margin: 16px 16px 4px auto;
+  display: inline-flex; align-items: center; justify-content: center; box-shadow: 3px 3px 0 var(--ruffo-ink) !important;
+}
+.menu-drawer > .menu-drawer__close-button .svg-wrapper { width: 16px; height: 16px; }
+.menu-drawer__navigation { padding-top: 0 !important; }
+.menu-drawer .menu-drawer__menu-item--mainlist,
+.menu-drawer .menu-drawer__menu > li > a.menu-drawer__menu-item {
+  font-family: var(--font-heading--family) !important; font-size: 30px !important; font-weight: 400 !important;
+  line-height: 1.15 !important; letter-spacing: 0; color: var(--ruffo-ink) !important; padding-block: 8px !important;
+}
+.menu-drawer .menu-drawer__menu-item--mainlist:hover,
+.menu-drawer .menu-drawer__menu > li > a.menu-drawer__menu-item:hover,
+.menu-drawer .menu-drawer__menu-item--active { color: var(--ruffo-red) !important; }
+
+/* Drawers (cart, filters): smooth Material-style slide using transform, with a fading backdrop */
+.theme-drawer__dialog--opening, .theme-drawer__dialog--opening-inline-start {
+  animation: ruffo-drawer-in 340ms cubic-bezier(0.2, 0, 0, 1) both !important;
+}
+.theme-drawer__dialog--closing {
+  animation: ruffo-drawer-out 240ms cubic-bezier(0.3, 0, 0.8, 0.15) forwards !important;
+}
+.theme-drawer__dialog--opening::backdrop, .theme-drawer__dialog--opening-inline-start::backdrop { animation: ruffo-fade-in 340ms ease-out both; }
+.theme-drawer__dialog--closing::backdrop { animation: ruffo-fade-out 240ms ease-in forwards; }
+.theme-drawer__dialog-instant, .theme-drawer__dialog-instant::backdrop { animation: none !important; }
+@keyframes ruffo-drawer-in { from { transform: translateX(100%); } to { transform: translateX(0); } }
+@keyframes ruffo-drawer-out { from { transform: translateX(0); } to { transform: translateX(100%); } }
+@keyframes ruffo-fade-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes ruffo-fade-out { from { opacity: 1; } to { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .theme-drawer__dialog--opening, .theme-drawer__dialog--closing,
+  .theme-drawer__dialog--opening::backdrop, .theme-drawer__dialog--closing::backdrop { animation-duration: 1ms !important; }
+}
+
+/* Cart drawer: one border on the thumbnail (the image had its own on top of the frame) */
+.cart-drawer__items .cart-items__media-container { overflow: hidden; background: #fff; }
+.cart-drawer__items .cart-items__media-container img, .cart-drawer__items .cart-items__media-image {
+  border: 0 !important; border-radius: 0 !important; --border-width: 0px;
+}
+/* Discount row: clear label and a proper round toggle */
+.cart-drawer__summary .cart-discount__summary { padding-block: 10px; align-items: center; }
+.cart-drawer__summary .cart-discount__label { font-weight: 800; font-size: 16px; color: var(--ruffo-ink); }
+.cart-drawer__summary .cart-discount .cart-totals__icon {
+  width: 32px; height: 32px; border: 2px solid var(--ruffo-ink); border-radius: 50%; background: #fff;
+  display: inline-flex; align-items: center; justify-content: center; flex: none;
+}
+.cart-drawer__summary .cart-discount .cart-totals__icon svg { width: 12px; height: 12px; --icon-stroke-width: 2.5px; }
