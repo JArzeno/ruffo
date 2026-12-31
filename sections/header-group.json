@@ -17,7 +17,7 @@
         "announcement_BxgCk9": {
           "type": "_announcement",
           "settings": {
-            "text": "Free Shipping over $35 · Calm dogs, happy homes",
+            "text": "Select items ship free · Shipping calculated at checkout",
             "link": "",
             "font": "var(--font-subheading--family)",
             "font_size": "1rem",

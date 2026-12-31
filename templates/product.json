@@ -366,7 +366,7 @@
                     "row_shipping_p": {
                       "type": "ruffo-policies",
                       "settings": {
-                        "text": "$4.99 US shipping · Free over $35. Delivers in 5–11 business days. Returns accepted within 30 days — see our Refund Policy."
+                        "text": "Shipping calculated at checkout · Select items ship free. Most orders arrive in 3–10 business days. Returns accepted within 30 days — see our Refund Policy."
                       },
                       "blocks": {}
                     }
