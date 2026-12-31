@@ -289,7 +289,7 @@
             "info_box": {
               "type": "ruffo-info-box",
               "settings": {
-                "delivery": "$4.99 US shipping · Free over $35.",
+                "delivery": "Shipping calculated at checkout · Select items ship free",
                 "returns": "Returns accepted within the policy window. See our refund policy for details.",
                 "checkout": "Secure checkout."
               },
