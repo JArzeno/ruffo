@@ -118,7 +118,7 @@
                   "type": "ruffo-badge",
                   "settings": {
                     "text": "",
-                    "show_free_shipping": true,
+                    "show_free_shipping": false,
                     "shipping_text": "Select items ship free"
                   },
                   "blocks": {}
@@ -190,6 +190,24 @@
                 "review_stars",
                 "price_tVjtKg"
               ]
+            },
+            "ruffo_trust": {
+              "type": "ruffo-trust",
+              "settings": {
+                "show_delivery": true,
+                "min_days": 3,
+                "max_days": 10,
+                "delivery_title": "Estimated delivery",
+                "shipping_title": "Select items ship free",
+                "shipping_note": "Shipping calculated at checkout",
+                "returns_title": "30-day returns",
+                "returns_note": "Unused items.",
+                "image": "shopify://shop_images/IMG_6713.heic",
+                "caption": "Ruffo, our dog",
+                "media_alt": "Ruffo, our schnauzer",
+                "video_label": "Play video of Ruffo"
+              },
+              "blocks": {}
             },
             "short_description": {
               "type": "ruffo-short-description",
@@ -286,15 +304,6 @@
               },
               "blocks": {}
             },
-            "info_box": {
-              "type": "ruffo-info-box",
-              "settings": {
-                "delivery": "Shipping calculated at checkout · Select items ship free",
-                "returns": "Returns accepted within the policy window. See our refund policy for details.",
-                "checkout": "Secure checkout."
-              },
-              "blocks": {}
-            },
             "accordion_ruffo": {
               "type": "accordion",
               "settings": {
@@ -384,11 +393,11 @@
           },
           "block_order": [
             "group_icgrde",
+            "ruffo_trust",
             "short_description",
             "variant_picker_R3rGDr",
             "buy_buttons_eYQEYi",
             "subscribe",
-            "info_box",
             "accordion_ruffo"
           ]
         }

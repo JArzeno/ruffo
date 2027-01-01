@@ -1,0 +1,103 @@
+{%- liquid
+  assign product_resource = closest.product
+  assign image = block.settings.image
+  assign video = block.settings.video
+  assign poster = image | default: video.preview_image
+  assign refund = shop.refund_policy
+  assign popover_id = 'RuffoVideo-' | append: block.id
+
+  # Count forward in business days (Monday to Friday) from today to get the delivery window.
+  assign min_days = block.settings.min_days
+  assign max_days = block.settings.max_days
+  if max_days < min_days
+    assign max_days = min_days
+  endif
+  assign day = 'now' | date: '%s' | plus: 0
+  assign counted = 0
+  for i in (1..60)
+    assign day = day | plus: 86400
+    assign weekday = day | date: '%u' | plus: 0
+    if weekday < 6
+      assign counted = counted | plus: 1
+      if counted == min_days
+        assign from_date = day | date: '%b %-d'
+      endif
+      if counted == max_days
+        assign to_date = day | date: '%b %-d'
+        break
+      endif
+    endif
+  endfor
+-%}
+<div class="ruffo-trust{% if poster == blank %} ruffo-trust--no-media{% endif %}" {{ block.shopify_attributes }}>
+  {% if poster != blank %}
+    {%- capture photo -%}
+      {{ poster | image_url: width: 288, height: 288, crop: 'center' | image_tag: widths: '96, 192, 288', sizes: '96px', loading: 'eager', alt: block.settings.media_alt }}
+    {%- endcapture -%}
+    <figure class="ruffo-trust__media">
+      {% if video != blank %}
+        <button type="button" class="ruffo-trust__play" popovertarget="{{ popover_id }}" aria-label="{{ block.settings.video_label | escape }}">
+          {{ photo }}
+          <span class="ruffo-trust__play-icon" aria-hidden="true">{{ 'icon-play.svg' | inline_asset_content }}</span>
+        </button>
+        <div id="{{ popover_id }}" class="ruffo-trust__popover" popover ontoggle="if (event.newState === 'closed') this.querySelector('video').pause()">
+          {{ video | video_tag: controls: true, preload: 'none', playsinline: true, image_size: '800x' }}
+          <button type="button" class="button ruffo-trust__close" popovertarget="{{ popover_id }}" popovertargetaction="hide">{{ 'actions.close' | t }}</button>
+        </div>
+      {% else %}
+        {{ photo }}
+      {% endif %}
+      {% if block.settings.caption != blank %}<figcaption>{{ block.settings.caption }}</figcaption>{% endif %}
+    </figure>
+  {% endif %}
+  <ul class="ruffo-trust__list">
+    {% if block.settings.show_delivery and product_resource.available %}
+      <li>
+        <strong>{{ block.settings.delivery_title }}</strong>
+        <span><span class="ruffo-trust__dates">{{ from_date }} – {{ to_date }}</span> ({{ min_days }}–{{ max_days }} business days)</span>
+      </li>
+    {% endif %}
+    {% if block.settings.shipping_title != blank %}
+      <li>
+        <strong>{{ block.settings.shipping_title }}</strong>
+        {% if block.settings.shipping_note != blank %}<span>{{ block.settings.shipping_note }}</span>{% endif %}
+      </li>
+    {% endif %}
+    {% if block.settings.returns_title != blank %}
+      <li>
+        <strong>{{ block.settings.returns_title }}</strong>
+        <span>
+          {{- block.settings.returns_note }}
+          {% if refund != blank %}<a href="{{ refund.url }}">{{ refund.title }}</a>{% endif -%}
+        </span>
+      </li>
+    {% endif %}
+  </ul>
+</div>
+
+{% schema %}
+{
+  "name": "Ruffo trust box",
+  "tag": null,
+  "settings": [
+    { "type": "header", "content": "Delivery estimate" },
+    { "type": "checkbox", "id": "show_delivery", "label": "Show delivery dates", "default": true, "info": "Hidden when the product is sold out." },
+    { "type": "range", "id": "min_days", "label": "Earliest (business days)", "min": 1, "max": 30, "step": 1, "default": 3 },
+    { "type": "range", "id": "max_days", "label": "Latest (business days)", "min": 1, "max": 30, "step": 1, "default": 10, "info": "Counted from today, Monday to Friday. Include processing time. Holidays are not skipped." },
+    { "type": "text", "id": "delivery_title", "label": "Title", "default": "Estimated delivery" },
+    { "type": "header", "content": "Shipping" },
+    { "type": "text", "id": "shipping_title", "label": "Title", "default": "Select items ship free" },
+    { "type": "text", "id": "shipping_note", "label": "Note", "default": "Shipping calculated at checkout" },
+    { "type": "header", "content": "Returns" },
+    { "type": "text", "id": "returns_title", "label": "Title", "default": "30-day returns" },
+    { "type": "text", "id": "returns_note", "label": "Note", "default": "Unused items." },
+    { "type": "header", "content": "Ruffo photo or video" },
+    { "type": "image_picker", "id": "image", "label": "Photo" },
+    { "type": "video", "id": "video", "label": "Video", "info": "Optional. The photo becomes the play button." },
+    { "type": "text", "id": "caption", "label": "Caption", "default": "Ruffo, our dog" },
+    { "type": "text", "id": "media_alt", "label": "Photo description", "default": "Ruffo, our schnauzer" },
+    { "type": "text", "id": "video_label", "label": "Play button label", "default": "Play video of Ruffo" }
+  ],
+  "presets": [ { "name": "Ruffo trust box" } ]
+}
+{% endschema %}
